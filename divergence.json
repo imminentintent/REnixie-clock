@@ -1,15 +1,15 @@
 {
-  "divergence": "1.050338",
+  "divergence": "1.031825",
   "field": "beta",
-  "updated_at": "2026-11-28T11:16:09+00:00",
-  "z": 0.072,
+  "updated_at": "2026-11-28T19:02:48+00:00",
+  "z": -0.69,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 137,
+  "new_stories": 144,
   "climate": {
-    "fast": -0.4583,
-    "slow": -0.4784,
-    "normal": -0.4705,
+    "fast": -0.4986,
+    "slow": -0.4838,
+    "normal": -0.4706,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -22,12 +22,12 @@
       "outlets": 5
     },
     {
-      "title": "Death toll in Pakistan building collapse rises to 8 with about 10 missing",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/death-toll-pakistan-building-collapse-rises-8-10-138480840",
-      "valence": -0.994,
-      "impact": 0.981,
-      "outlets": 1
+      "title": "From school to wedding house: Myanmar military airstrikes leave over 35 civilians dead",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/from-school-to-wedding-house-myanmar-military-airstrikes-leave-over-35-civilians-dead/articleshow/136252078.cms",
+      "valence": -0.947,
+      "impact": 1.0,
+      "outlets": 5
     },
     {
       "title": "What can we learn from successful peace deals? | Episode 2",
@@ -46,27 +46,27 @@
       "outlets": 1
     },
     {
-      "title": "War, fuel costs and aid cuts raise famine risk across 16 hotspots, UN agencies warn",
-      "source": "CBC",
-      "link": "https://www.cbc.ca/news/world/united-nations-food-report-hunger-warning-sudan-yemen-9.7438374?cmp=rss",
-      "valence": -0.922,
-      "impact": 0.988,
+      "title": "‘Pieces of wood &amp; human flesh were flying’: Witnesses after Afg blast kills 10, injures 110",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/south-asia/pieces-of-wood-human-flesh-were-flying-witnesses-recount-horror-after-afghanistan-school-blast-kills-10-injures-110/articleshow/136251468.cms",
+      "valence": -0.97,
+      "impact": 0.928,
       "outlets": 1
     },
     {
-      "title": "Houthis report 11 killed, including children, in an airstrike, and other Mideast news",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/houthis-report-11-killed-including-children-airstrike-mideast-138478032",
-      "valence": -0.956,
-      "impact": 0.94,
+      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+      "valence": -0.935,
+      "impact": 0.91,
       "outlets": 1
     },
     {
-      "title": "Azerbaijani and Armenian civil societies seek 'new history' in new round of peace talks",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/11/27/azerbaijani-and-armenian-civil-societies-seek-new-history-in-new-round-of-peace-talks",
-      "valence": 0.905,
-      "impact": 0.895,
+      "title": "Dozens reported killed in series of Myanmar air attacks",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+      "valence": -0.935,
+      "impact": 0.91,
       "outlets": 1
     },
     {
@@ -86,17 +86,17 @@
       "outlets": 6
     },
     {
-      "title": "London's 1814 Beer Flood: Brewery disaster killed eight in bizarre tragedy",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/uk/in-1814-a-brewery-vat-burst-and-sent-a-wave-of-beer-through-london-streets-eight-people-died-in-one-of-historys-strangest-industrial-disasters/articleshow/136215036.cms",
-      "valence": -0.922,
-      "impact": 0.88,
-      "outlets": 1
+      "title": "At least nine reported killed across Ukraine, while Russia downs near-record number of drones",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/at-least-nine-reported-killed-across-ukraine-while-russia-downs-near-record-number-of-drones/article71755315.ece",
+      "valence": -0.716,
+      "impact": 1.0,
+      "outlets": 5
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 37,
+    "live": 38,
     "total": 38
   }
 }
