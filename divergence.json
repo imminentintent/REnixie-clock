@@ -1,15 +1,15 @@
 {
-  "divergence": "1.031825",
+  "divergence": "1.033716",
   "field": "beta",
-  "updated_at": "2026-11-28T19:02:48+00:00",
-  "z": -0.69,
+  "updated_at": "2026-11-29T00:45:28+00:00",
+  "z": -0.612,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 144,
+  "new_stories": 89,
   "climate": {
-    "fast": -0.4986,
-    "slow": -0.4838,
-    "normal": -0.4706,
+    "fast": -0.4943,
+    "slow": -0.4837,
+    "normal": -0.4707,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -38,12 +38,12 @@
       "outlets": 1
     },
     {
-      "title": "Love Star Wars, Andy Weir or Ryan Gosling? These Lego Star Wars and Project Hail Mary sets are my favorites",
-      "source": "SpaceCom",
-      "link": "https://www.space.com/entertainment/space-toys-lego/love-star-wars-andy-weir-or-ryan-gosling-these-lego-star-wars-and-project-hail-mary-sets-are-my-favorites",
-      "valence": -0.964,
-      "impact": 0.99,
-      "outlets": 1
+      "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/middle-east/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites",
+      "valence": -0.922,
+      "impact": 1.0,
+      "outlets": 2
     },
     {
       "title": "‘Pieces of wood &amp; human flesh were flying’: Witnesses after Afg blast kills 10, injures 110",
@@ -70,14 +70,6 @@
       "outlets": 1
     },
     {
-      "title": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike?traffic_source=rss",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
       "title": "Israeli strike killed two staff outside Gaza clinic, medical charity MSF says",
       "source": "RFI",
       "link": "https://www.rfi.fr/en/international/20261128-israeli-strike-killed-two-staff-outside-gaza-clinic-medical-charity-msf-says",
@@ -92,11 +84,19 @@
       "valence": -0.716,
       "impact": 1.0,
       "outlets": 5
+    },
+    {
+      "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+      "valence": -0.716,
+      "impact": 1.0,
+      "outlets": 2
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
