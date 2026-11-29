@@ -1,25 +1,25 @@
 {
-  "divergence": "1.034227",
+  "divergence": "1.031957",
   "field": "beta",
-  "updated_at": "2026-11-29T08:14:09+00:00",
-  "z": -0.591,
+  "updated_at": "2026-11-29T17:03:40+00:00",
+  "z": -0.685,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 106,
+  "new_stories": 171,
   "climate": {
-    "fast": -0.493,
-    "slow": -0.4839,
-    "normal": -0.4709,
+    "fast": -0.4974,
+    "slow": -0.4854,
+    "normal": -0.471,
     "spread": 0.03
   },
   "top_stories_24h": [
     {
-      "title": "At least seven killed, 97 injured in explosion at a middle school in eastern Afghanistan",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
-      "valence": -0.976,
+      "title": "11 Miners Killed in Attack: Militants abducted and killed 11 coal workers; police search for attackers",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/pakistan/11-miners-kidnapped-killed-in-militant-attack-in-pakistans-balochistan/articleshow/136268635.cms",
+      "valence": -0.989,
       "impact": 1.0,
-      "outlets": 5
+      "outlets": 2
     },
     {
       "title": "From school to wedding house: Myanmar military airstrikes leave over 35 civilians dead",
@@ -28,14 +28,6 @@
       "valence": -0.947,
       "impact": 1.0,
       "outlets": 5
-    },
-    {
-      "title": "What can we learn from successful peace deals? | Episode 2",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/11/28/what-can-we-learn-from-successful-peace-deals-episode-2?traffic_source=rss",
-      "valence": 0.989,
-      "impact": 0.978,
-      "outlets": 1
     },
     {
       "title": "Death toll from Pakistan building collapse rises to 15",
@@ -54,11 +46,19 @@
       "outlets": 2
     },
     {
-      "title": "‘Pieces of wood &amp; human flesh were flying’: Witnesses after Afg blast kills 10, injures 110",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/south-asia/pieces-of-wood-human-flesh-were-flying-witnesses-recount-horror-after-afghanistan-school-blast-kills-10-injures-110/articleshow/136251468.cms",
-      "valence": -0.97,
-      "impact": 0.928,
+      "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
+      "valence": -0.862,
+      "impact": 1.0,
+      "outlets": 3
+    },
+    {
+      "title": "Myanmar nationalists protest UN court's genocide ruling",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/myanmar-nationalists-protest-un-courts-genocide-ruling/article71757186.ece",
+      "valence": -0.862,
+      "impact": 0.97,
       "outlets": 1
     },
     {
@@ -78,25 +78,25 @@
       "outlets": 1
     },
     {
-      "title": "Israeli strike killed two staff outside Gaza clinic, medical charity MSF says",
-      "source": "RFI",
-      "link": "https://www.rfi.fr/en/international/20261128-israeli-strike-killed-two-staff-outside-gaza-clinic-medical-charity-msf-says",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 6
+      "title": "Drone attacks kill 14 civilians in Sudan's West Kordofan",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/drone-attacks-kill-14-civilians-in-sudans-west-kordofan/article71758316.ece",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
     },
     {
-      "title": "At least nine reported killed across Ukraine, while Russia downs near-record number of drones",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/at-least-nine-reported-killed-across-ukraine-while-russia-downs-near-record-number-of-drones/article71755315.ece",
-      "valence": -0.716,
+      "title": "Yemen war can end ‘tomorrow’ if Houthis come to the table: Saudi-led coalition official",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-to-the-table-saudi-led-coalition-official-says",
+      "valence": -0.762,
       "impact": 1.0,
-      "outlets": 5
+      "outlets": 2
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
