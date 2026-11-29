@@ -1,15 +1,15 @@
 {
-  "divergence": "1.033716",
+  "divergence": "1.034227",
   "field": "beta",
-  "updated_at": "2026-11-29T00:45:28+00:00",
-  "z": -0.612,
+  "updated_at": "2026-11-29T08:14:09+00:00",
+  "z": -0.591,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 89,
+  "new_stories": 106,
   "climate": {
-    "fast": -0.4943,
-    "slow": -0.4837,
-    "normal": -0.4707,
+    "fast": -0.493,
+    "slow": -0.4839,
+    "normal": -0.4709,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -35,6 +35,14 @@
       "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/11/28/what-can-we-learn-from-successful-peace-deals-episode-2?traffic_source=rss",
       "valence": 0.989,
       "impact": 0.978,
+      "outlets": 1
+    },
+    {
+      "title": "Death toll from Pakistan building collapse rises to 15",
+      "source": "CNA",
+      "link": "https://www.channelnewsasia.com/asia/death-toll-pakistan-building-collapse-rises-15-6590526",
+      "valence": -0.987,
+      "impact": 0.968,
       "outlets": 1
     },
     {
@@ -84,19 +92,11 @@
       "valence": -0.716,
       "impact": 1.0,
       "outlets": 5
-    },
-    {
-      "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 2
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 37,
+    "live": 38,
     "total": 38
   }
 }
