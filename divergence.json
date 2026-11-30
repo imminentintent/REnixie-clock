@@ -1,14 +1,14 @@
 {
-  "divergence": "1.044295",
+  "divergence": "1.037514",
   "field": "beta",
-  "updated_at": "2026-11-29T23:16:14+00:00",
-  "z": -0.177,
+  "updated_at": "2026-11-30T04:23:57+00:00",
+  "z": -0.456,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 129,
+  "new_stories": 96,
   "climate": {
-    "fast": -0.471,
-    "slow": -0.4817,
+    "fast": -0.4859,
+    "slow": -0.4836,
     "normal": -0.4711,
     "spread": 0.03
   },
@@ -30,6 +30,14 @@
       "outlets": 1
     },
     {
+      "title": "7.5-magnitude earthquake near Alaska’s Aleutian Islands triggers tsunami warning",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/united-states/7-5-magnitude-earthquake-strikes-near-alaska-tsunami-warning-issued",
+      "valence": -0.956,
+      "impact": 0.97,
+      "outlets": 1
+    },
+    {
       "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
@@ -43,6 +51,14 @@
       "link": "https://www.thehindu.com/news/international/myanmar-nationalists-protest-un-courts-genocide-ruling/article71757186.ece",
       "valence": -0.862,
       "impact": 0.97,
+      "outlets": 1
+    },
+    {
+      "title": "3 injured in stabbing attack at South Korean middle school",
+      "source": "CNA",
+      "link": "https://www.channelnewsasia.com/east-asia/stabbing-south-korea-middle-school-6591811",
+      "valence": -0.97,
+      "impact": 0.91,
       "outlets": 1
     },
     {
@@ -68,22 +84,6 @@
       "valence": -0.862,
       "impact": 0.93,
       "outlets": 1
-    },
-    {
-      "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "Earthquake and multiple aftershocks rattle Los Angeles",
-      "source": "JapanTimes",
-      "link": "https://www.japantimes.co.jp/news/2026/11/29/world/earthquake-aftershocks-los-angeles/",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 3
     },
     {
       "title": "At least 2 Awami League activists killed in fresh clashes with BNP workers",
