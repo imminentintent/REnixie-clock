@@ -1,33 +1,25 @@
 {
-  "divergence": "1.037514",
+  "divergence": "1.040288",
   "field": "beta",
-  "updated_at": "2026-11-30T04:23:57+00:00",
-  "z": -0.456,
+  "updated_at": "2026-11-30T15:56:08+00:00",
+  "z": -0.342,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 96,
+  "new_stories": 294,
   "climate": {
-    "fast": -0.4859,
-    "slow": -0.4836,
-    "normal": -0.4711,
+    "fast": -0.48,
+    "slow": -0.4828,
+    "normal": -0.4713,
     "spread": 0.03
   },
   "top_stories_24h": [
     {
-      "title": "11 Miners Killed in Attack: Militants abducted and killed 11 coal workers; police search for attackers",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/pakistan/11-miners-kidnapped-killed-in-militant-attack-in-pakistans-balochistan/articleshow/136268635.cms",
-      "valence": -0.989,
+      "title": "Myanmar bus carrying students and teachers crashes into ravine, killing at least 24",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/myanmar-bus-carrying-students-and-teachers-crashes-into-ravine-killing-at-least-24/article71760031.ece",
+      "valence": -0.922,
       "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "Death toll from Pakistan building collapse rises to 15",
-      "source": "CNA",
-      "link": "https://www.channelnewsasia.com/asia/death-toll-pakistan-building-collapse-rises-15-6590526",
-      "valence": -0.987,
-      "impact": 0.968,
-      "outlets": 1
+      "outlets": 5
     },
     {
       "title": "7.5-magnitude earthquake near Alaska’s Aleutian Islands triggers tsunami warning",
@@ -38,19 +30,19 @@
       "outlets": 1
     },
     {
-      "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
-      "valence": -0.862,
-      "impact": 1.0,
-      "outlets": 3
+      "title": "A magnitude 7.4 earthquake shakes islands in southwestern Alaska but doesn't cause a tsunami",
+      "source": "PhysOrg",
+      "link": "https://phys.org/news/2026-11-magnitude-earthquake-islands-southwestern-alaska.html",
+      "valence": -0.956,
+      "impact": 0.97,
+      "outlets": 1
     },
     {
-      "title": "Myanmar nationalists protest UN court's genocide ruling",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/myanmar-nationalists-protest-un-courts-genocide-ruling/article71757186.ece",
-      "valence": -0.862,
-      "impact": 0.97,
+      "title": "A-bomb survivor protests Japan’s absence from nuclear arms ban talks",
+      "source": "JapanTimes",
+      "link": "https://www.japantimes.co.jp/news/2026/11/30/japan/a-bomb-survivor-angry-japan-absence-nuke-ban-talks/",
+      "valence": -0.885,
+      "impact": 0.966,
       "outlets": 1
     },
     {
@@ -62,20 +54,20 @@
       "outlets": 1
     },
     {
+      "title": "Missing Medal of Honor awarded to Vietnam War hero returns to family after 35 years",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-us-air-force-colonels-medal-of-honor-vanished-from-his-luggage-more-than-30-years-ago-seven-years-after-his-death-the-original-decoration-has-finally-been-returned-to-his-son-at-a-texas-museum/articleshow/136299598.cms",
+      "valence": -0.885,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
       "title": "Drone attacks kill 14 civilians in Sudan's West Kordofan",
       "source": "TheHindu",
       "link": "https://www.thehindu.com/news/international/drone-attacks-kill-14-civilians-in-sudans-west-kordofan/article71758316.ece",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
-    },
-    {
-      "title": "Yemen war can end ‘tomorrow’ if Houthis come to the table: Saudi-led coalition official",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-to-the-table-saudi-led-coalition-official-says",
-      "valence": -0.762,
-      "impact": 1.0,
-      "outlets": 2
     },
     {
       "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
@@ -86,9 +78,17 @@
       "outlets": 1
     },
     {
-      "title": "At least 2 Awami League activists killed in fresh clashes with BNP workers",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/south-asia/at-least-2-awami-league-activists-killed-in-fresh-clashes-with-bnp-workers-ahead-of-sheikh-hasinas-proposed-december-16-return/articleshow/136269346.cms",
+      "title": "Hippo kills tourist as she walked back to lodge in South Africa",
+      "source": "CBSNews",
+      "link": "https://www.cbsnews.com/news/hippo-kills-tourist-lodge-isimangaliso-wetland-park-south-africa/",
+      "valence": -0.716,
+      "impact": 1.0,
+      "outlets": 3
+    },
+    {
+      "title": "Indonesia’s Prabowo alleges former police chief tried to remove him from office and ‘kill’ him",
+      "source": "JapanTimes",
+      "link": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/indonesia-prabowo-police-chief-assassination/",
       "valence": -0.716,
       "impact": 1.0,
       "outlets": 2
@@ -96,7 +96,7 @@
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
