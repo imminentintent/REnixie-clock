@@ -1,18 +1,26 @@
 {
-  "divergence": "1.040288",
+  "divergence": "1.041787",
   "field": "beta",
-  "updated_at": "2026-11-30T15:56:08+00:00",
-  "z": -0.342,
+  "updated_at": "2026-12-01T06:25:08+00:00",
+  "z": -0.28,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 294,
+  "new_stories": 326,
   "climate": {
-    "fast": -0.48,
-    "slow": -0.4828,
-    "normal": -0.4713,
+    "fast": -0.4774,
+    "slow": -0.4819,
+    "normal": -0.4714,
     "spread": 0.03
   },
   "top_stories_24h": [
+    {
+      "title": "US judge pauses execution of Nidal Hasan, who killed 13 people in 2009 Fort Hood attack",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/us/us-judge-pauses-execution-of-nidal-hasan-who-killed-13-people-in-2009-fort-hood-attack/articleshow/136310427.cms",
+      "valence": -0.935,
+      "impact": 1.0,
+      "outlets": 9
+    },
     {
       "title": "Myanmar bus carrying students and teachers crashes into ravine, killing at least 24",
       "source": "TheHindu",
@@ -22,12 +30,12 @@
       "outlets": 5
     },
     {
-      "title": "7.5-magnitude earthquake near Alaska’s Aleutian Islands triggers tsunami warning",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/united-states/7-5-magnitude-earthquake-strikes-near-alaska-tsunami-warning-issued",
-      "valence": -0.956,
-      "impact": 0.97,
-      "outlets": 1
+      "title": "Driver pleads guilty to killing former Flames player Gaudreau and his brother in 2024 crash",
+      "source": "CBC",
+      "link": "https://www.cbc.ca/sports/hockey/nhl/gaudreau-brothers-trial-guilty-plea-9.7442727?cmp=rss",
+      "valence": -0.922,
+      "impact": 1.0,
+      "outlets": 2
     },
     {
       "title": "A magnitude 7.4 earthquake shakes islands in southwestern Alaska but doesn't cause a tsunami",
@@ -35,6 +43,14 @@
       "link": "https://phys.org/news/2026-11-magnitude-earthquake-islands-southwestern-alaska.html",
       "valence": -0.956,
       "impact": 0.97,
+      "outlets": 1
+    },
+    {
+      "title": "China says reports of satellite activity during Pahalgam terror attack are ‘ill-motivated’",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/china-says-reports-of-satellite-activity-during-pahalgam-terror-attack-are-ill-motivated/article71763555.ece",
+      "valence": -0.935,
+      "impact": 0.94,
       "outlets": 1
     },
     {
@@ -46,12 +62,12 @@
       "outlets": 1
     },
     {
-      "title": "3 injured in stabbing attack at South Korean middle school",
-      "source": "CNA",
-      "link": "https://www.channelnewsasia.com/east-asia/stabbing-south-korea-middle-school-6591811",
-      "valence": -0.97,
-      "impact": 0.91,
-      "outlets": 1
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "valence": -0.8,
+      "impact": 1.0,
+      "outlets": 4
     },
     {
       "title": "Missing Medal of Honor awarded to Vietnam War hero returns to family after 35 years",
@@ -62,41 +78,25 @@
       "outlets": 1
     },
     {
-      "title": "Drone attacks kill 14 civilians in Sudan's West Kordofan",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/drone-attacks-kill-14-civilians-in-sudans-west-kordofan/article71758316.ece",
+      "title": "Drone attack kills a soldier in northern Colombia as fighting intensifies in rural areas",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/drone-attack-kills-soldier-northern-colombia-fighting-intensifies-138542893",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
     },
     {
-      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
-      "valence": -0.862,
-      "impact": 0.93,
+      "title": "Outages and digital pandemics: Preventing the next digital crisis",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/11/30/outages-and-digital-pandemics-preventing-the-next-digital-crisis",
+      "valence": -0.905,
+      "impact": 0.92,
       "outlets": 1
-    },
-    {
-      "title": "Hippo kills tourist as she walked back to lodge in South Africa",
-      "source": "CBSNews",
-      "link": "https://www.cbsnews.com/news/hippo-kills-tourist-lodge-isimangaliso-wetland-park-south-africa/",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 3
-    },
-    {
-      "title": "Indonesia’s Prabowo alleges former police chief tried to remove him from office and ‘kill’ him",
-      "source": "JapanTimes",
-      "link": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/indonesia-prabowo-police-chief-assassination/",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 2
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 37,
+    "live": 36,
     "total": 38
   }
 }
