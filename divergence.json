@@ -1,81 +1,73 @@
 {
-  "divergence": "1.061350",
+  "divergence": "1.065012",
   "field": "beta",
-  "updated_at": "2026-12-02T03:17:13+00:00",
-  "z": 0.525,
+  "updated_at": "2026-12-03T02:51:27+00:00",
+  "z": 0.676,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 417,
+  "new_stories": 464,
   "climate": {
-    "fast": -0.4392,
-    "slow": -0.4721,
-    "normal": -0.4711,
+    "fast": -0.4361,
+    "slow": -0.4655,
+    "normal": -0.4706,
     "spread": 0.03
   },
   "top_stories_24h": [
     {
-      "title": "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border",
-      "source": "France24",
-      "link": "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border",
-      "valence": -0.987,
+      "title": "Rubio warns against widening Ukraine war as Poland seeks missile shootdowns at NATO",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece",
+      "valence": -0.947,
+      "impact": 1.0,
+      "outlets": 5
+    },
+    {
+      "title": "Russian attacks target Ukrainian railways, buses and ports as 6 are killed in Kharkiv",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/russian-strike-kharkiv-bus-station-kills-6-wounds-138592078",
+      "valence": -0.935,
+      "impact": 1.0,
+      "outlets": 3
+    },
+    {
+      "title": "Huge storm causes flooding, mudslides in Southern California, leaving 1 person presumed dead",
+      "source": "CBC",
+      "link": "https://www.cbc.ca/news/world/southern-california-storm-floods-9.7443616?cmp=rss",
+      "valence": -0.905,
       "impact": 1.0,
       "outlets": 2
     },
     {
-      "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/2/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war?traffic_source=rss",
-      "valence": -0.947,
-      "impact": 0.97,
-      "outlets": 1
-    },
-    {
-      "title": "Israel's lethal attacks, mass displacement in south Lebanon amount to war crimes: UN report",
-      "source": "CBC",
-      "link": "https://www.cbc.ca/news/world/united-nations-investigation-lebanon-israel-war-crimes-9.7442964?cmp=rss",
-      "valence": -0.947,
-      "impact": 0.97,
-      "outlets": 1
-    },
-    {
-      "title": "Gunmen kill more than 40, hundreds missing in Nigeria attack, villagers say",
+      "title": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower",
       "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/suspected-armed-bandits-kill-more-than-40-people-in-nigeria-villagers-say",
-      "valence": -0.97,
-      "impact": 0.946,
-      "outlets": 1
-    },
-    {
-      "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
-      "source": "UNNews",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168914",
-      "valence": -0.905,
-      "impact": 0.964,
-      "outlets": 1
-    },
-    {
-      "title": "Boat carrying migrants capsizes off Mauritania, with at least 50 dead and dozens missing",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/boat-carrying-migrants-capsizes-off-mauritania-many-dead-and-dozens-missing/article71766731.ece",
-      "valence": -0.834,
+      "link": "https://www.straitstimes.com/world/middle-east/four-injured-as-shrapnel-from-intercepted-houthi-missile-hits-riyadh-office-tower",
+      "valence": -0.862,
       "impact": 1.0,
-      "outlets": 4
+      "outlets": 2
     },
     {
-      "title": "Paraguay arrests former first lady in probe of bank collapse that toppled her husband",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/paraguay-arrests-former-first-lady-in-probe-of-bank-collapse-that-toppled-her-husband/article71766954.ece",
+      "title": "Lebanon arrests Syria ex-general wanted by France over chemical attacks",
+      "source": "RFI",
+      "link": "https://www.rfi.fr/en/international/20261202-lebanon-arrests-syria-ex-general-wanted-by-france-over-chemical-attacks",
       "valence": -0.8,
       "impact": 1.0,
-      "outlets": 4
+      "outlets": 3
     },
     {
-      "title": "Surviving Russia's strikes 'absolutely random,' says Kyiv resident after missile barrage kills 5",
-      "source": "CBC",
-      "link": "https://www.cbc.ca/news/world/russia-ukraine-missile-attack-day-1742-9.7442876?cmp=rss",
+      "title": "Russian drone attack kills orchestra member, Ukrainian opera suspends activity",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/europe/russian-drone-attack-kills-orchestra-member-ukrainian-opera-suspends-activity",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
+    },
+    {
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "valence": -0.762,
+      "impact": 1.0,
+      "outlets": 4
     },
     {
       "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
@@ -86,10 +78,18 @@
       "outlets": 1
     },
     {
-      "title": "U.S. military kills 6 in strike on alleged drug boat in Caribbean Sea",
+      "title": "Iranian drone that killed 6 soldiers in Kuwait evaded U.S. defences, Army inquiry says",
       "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/us-military-kills-6-in-strike-on-alleged-drug-boat-in-caribbean-sea/article71764072.ece",
+      "link": "https://www.thehindu.com/news/international/iranian-drone-that-killed-6-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says/article71768004.ece",
       "valence": -0.716,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
+      "title": "Nobel Peace Prize body chief will not get new term, Norway’s Labour Party says days before ceremony",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/europe/nobel-peace-prize-body-chief-will-not-get-new-term-norways-labour-party-says-days-before-ceremony",
+      "valence": 0.664,
       "impact": 1.0,
       "outlets": 2
     }
