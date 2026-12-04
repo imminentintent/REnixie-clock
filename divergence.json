@@ -1,26 +1,18 @@
 {
-  "divergence": "1.055899",
+  "divergence": "1.028783",
   "field": "beta",
-  "updated_at": "2026-12-04T03:49:58+00:00",
-  "z": 0.301,
+  "updated_at": "2026-12-04T13:50:59+00:00",
+  "z": -0.815,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 448,
+  "new_stories": 265,
   "climate": {
-    "fast": -0.4579,
-    "slow": -0.4653,
-    "normal": -0.4704,
+    "fast": -0.512,
+    "slow": -0.4777,
+    "normal": -0.4706,
     "spread": 0.03
   },
   "top_stories_24h": [
-    {
-      "title": "Nepal declares nearly 4,000 missing in August floods dead, clearing way for death certificates",
-      "source": "CBC",
-      "link": "https://www.cbc.ca/news/world/nepal-death-certificates-9.7446057?cmp=rss",
-      "valence": -0.989,
-      "impact": 1.0,
-      "outlets": 5
-    },
     {
       "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
       "source": "ABCNews",
@@ -28,6 +20,14 @@
       "valence": -0.935,
       "impact": 1.0,
       "outlets": 3
+    },
+    {
+      "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
+      "source": "NYTimes",
+      "link": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+      "valence": -0.984,
+      "impact": 0.968,
+      "outlets": 1
     },
     {
       "title": "Rubio says Russia not serious about Ukraine peace deal: Sources",
@@ -46,20 +46,28 @@
       "outlets": 1
     },
     {
-      "title": "Ukraine: Russian daytime drone attacks kill 10 and injure dozens in Kyiv",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/video/2026/12/03/ukraine-russian-daytime-drone-attacks-kill-10-and-injure-dozens-in-kyiv-meta-description",
-      "valence": -0.976,
-      "impact": 0.946,
-      "outlets": 1
+      "title": "What is Russia's Sarov nuclear arms research centre, where five staff were killed?",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/europe/what-is-russias-sarov-nuclear-arms-research-centre-where-five-staff-were-killed",
+      "valence": -0.862,
+      "impact": 1.0,
+      "outlets": 12
     },
     {
-      "title": "France is set for its hottest year on record after heatwaves and wildfires",
-      "source": "RFI",
-      "link": "https://www.rfi.fr/en/france/20261203-france-is-set-for-its-hottest-year-on-record-after-heatwaves-and-wildfires",
+      "title": "Iran-linked hackers steal US inmate data, send bomb threats to jails",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/middle-east/iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-to-jails",
       "valence": -0.862,
       "impact": 1.0,
       "outlets": 2
+    },
+    {
+      "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+      "valence": -0.935,
+      "impact": 0.95,
+      "outlets": 1
     },
     {
       "title": "One dead, six injured after explosion at Jurong Island worksite",
@@ -84,19 +92,11 @@
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
-    },
-    {
-      "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
-      "valence": -0.762,
-      "impact": 1.0,
-      "outlets": 5
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
