@@ -1,25 +1,25 @@
 {
-  "divergence": "1.027669",
+  "divergence": "1.044457",
   "field": "beta",
-  "updated_at": "2026-12-05T12:23:27+00:00",
-  "z": -0.861,
+  "updated_at": "2026-12-05T20:46:27+00:00",
+  "z": -0.17,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 141,
+  "new_stories": 148,
   "climate": {
-    "fast": -0.5121,
-    "slow": -0.481,
+    "fast": -0.4763,
+    "slow": -0.4759,
     "normal": -0.471,
     "spread": 0.03
   },
   "top_stories_24h": [
     {
-      "title": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/europe/new-russian-attack-on-capital-by-ballistic-missiles-kyiv-mayor-says",
-      "valence": -0.995,
-      "impact": 0.984,
-      "outlets": 1
+      "title": "Over 6,00,000 Russian troops killed in Ukraine since Moscow invaded, U.K. MI6 spy agency chief says",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-mi6-spy-agency-chief-says/article71780720.ece",
+      "valence": -0.956,
+      "impact": 1.0,
+      "outlets": 3
     },
     {
       "title": "Trump calls Iran war’s political toll a ‘small price to pay’ and hints at full-scale war",
@@ -30,12 +30,12 @@
       "outlets": 1
     },
     {
-      "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
-      "source": "NYTimes",
-      "link": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
-      "valence": -0.984,
-      "impact": 0.968,
-      "outlets": 1
+      "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+      "valence": -0.935,
+      "impact": 1.0,
+      "outlets": 2
     },
     {
       "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
@@ -54,12 +54,12 @@
       "outlets": 4
     },
     {
-      "title": "Death toll rises to 62 in unrest in Indonesia’s Papua region after independence anniversary",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/death-toll-rises-62-unrest-indonesias-papua-region-138658932",
-      "valence": -0.98,
-      "impact": 0.96,
-      "outlets": 1
+      "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
+      "valence": -0.905,
+      "impact": 1.0,
+      "outlets": 5
     },
     {
       "title": "Colombia arrests three linked to bombing attacks on media outlets",
@@ -67,14 +67,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
       "valence": -0.964,
       "impact": 0.958,
-      "outlets": 1
-    },
-    {
-      "title": "French local official 'worried' a racist terror attack could happen in his city",
-      "source": "France24",
-      "link": "https://www.france24.com/en/french-local-official-worried-a-racist-terror-attack-could-happen-in-his-city",
-      "valence": -0.935,
-      "impact": 0.94,
       "outlets": 1
     },
     {
@@ -89,6 +81,14 @@
       "title": "Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17",
       "source": "ABCNews",
       "link": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "Twelve killed by Russian attacks on Ukraine, key dam targeted",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted/article71781750.ece",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
