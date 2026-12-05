@@ -1,14 +1,14 @@
 {
-  "divergence": "1.038899",
+  "divergence": "1.046093",
   "field": "beta",
-  "updated_at": "2026-12-04T21:46:57+00:00",
-  "z": -0.399,
+  "updated_at": "2026-12-05T03:16:29+00:00",
+  "z": -0.103,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 254,
+  "new_stories": 120,
   "climate": {
-    "fast": -0.4898,
-    "slow": -0.4754,
+    "fast": -0.4749,
+    "slow": -0.4728,
     "normal": -0.4707,
     "spread": 0.03
   },
@@ -30,12 +30,12 @@
       "outlets": 1
     },
     {
-      "title": "Rubio says Russia not serious about Ukraine peace deal: Sources",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/united-states/rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say",
-      "valence": 0.976,
-      "impact": 0.964,
-      "outlets": 1
+      "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+      "source": "NYTimes",
+      "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "valence": -0.922,
+      "impact": 1.0,
+      "outlets": 2
     },
     {
       "title": "Death toll rises to 62 in unrest in Indonesia’s Papua region after independence anniversary",
@@ -43,14 +43,6 @@
       "link": "https://abcnews.com/International/wireStory/death-toll-rises-62-unrest-indonesias-papua-region-138658932",
       "valence": -0.98,
       "impact": 0.96,
-      "outlets": 1
-    },
-    {
-      "title": "Floods from Himalayan lakes could kill hundreds. An hour's warning could avert nearly all deaths",
-      "source": "PhysOrg",
-      "link": "https://phys.org/news/2026-12-himalayan-lakes-hundreds-hour-avert.html",
-      "valence": -0.98,
-      "impact": 0.952,
       "outlets": 1
     },
     {
@@ -86,11 +78,19 @@
       "outlets": 1
     },
     {
-      "title": "One dead, six injured after explosion at Jurong Island worksite",
-      "source": "CNA",
-      "link": "https://www.channelnewsasia.com/singapore/jurong-island-fire-silo-one-dead-6603921",
-      "valence": -0.97,
-      "impact": 0.928,
+      "title": "French local official 'worried' a racist terror attack could happen in his city",
+      "source": "France24",
+      "link": "https://www.france24.com/en/french-local-official-worried-a-racist-terror-attack-could-happen-in-his-city",
+      "valence": -0.935,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
+      "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+      "valence": -0.922,
+      "impact": 0.892,
       "outlets": 1
     }
   ],
