@@ -1,15 +1,15 @@
 {
-  "divergence": "1.033158",
+  "divergence": "1.011194",
   "field": "beta",
-  "updated_at": "2026-12-06T02:00:11+00:00",
-  "z": -0.635,
+  "updated_at": "2026-12-06T10:11:52+00:00",
+  "z": -1.539,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 85,
+  "new_stories": 119,
   "climate": {
-    "fast": -0.4995,
-    "slow": -0.4806,
-    "normal": -0.4711,
+    "fast": -0.5443,
+    "slow": -0.4902,
+    "normal": -0.4715,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -22,18 +22,26 @@
       "outlets": 3
     },
     {
-      "title": "Trump calls Iran war’s political toll a ‘small price to pay’ and hints at full-scale war",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/united-states/trump-calls-iran-wars-political-toll-a-small-price-to-pay-and-hints-at-full-scale-war",
-      "valence": -0.964,
-      "impact": 0.99,
-      "outlets": 1
-    },
-    {
       "title": "Armed men kill at least 30 in village attacks in central Nigeria",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
       "valence": -0.935,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
+      "title": "A surfer was killed in a suspected shark attack in southeastern Australia",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/surfer-killed-suspected-shark-attack-southeastern-australia-138700116",
+      "valence": -0.935,
+      "impact": 1.0,
+      "outlets": 4
+    },
+    {
+      "title": "Market building collapses in Indonesia’s East Java, leaving three dead and others feared trapped",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/market-building-collapses-in-indonesia-east-java-leaving-several-dead-december-6-2026/article71783131.ece",
+      "valence": -0.922,
       "impact": 1.0,
       "outlets": 2
     },
@@ -62,41 +70,33 @@
       "outlets": 2
     },
     {
+      "title": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+      "valence": -0.935,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
+      "title": "Man arrested at Bondi beach ahead of event marking shooting anniversary: police",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/man-arrested-at-bondi-beach-ahead-of-event-marking-shooting-anniversary-police/article71783180.ece",
+      "valence": -0.8,
+      "impact": 1.0,
+      "outlets": 4
+    },
+    {
       "title": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says",
       "source": "StraitsTimes",
       "link": "https://www.straitstimes.com/world/at-least-30-killed-in-attacks-in-nigerias-plateau-state-youth-group-says",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
-    },
-    {
-      "title": "Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
-    },
-    {
-      "title": "Twelve killed by Russian attacks on Ukraine, key dam targeted",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted/article71781750.ece",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
-    },
-    {
-      "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
-      "valence": -0.862,
-      "impact": 0.94,
-      "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
