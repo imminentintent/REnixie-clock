@@ -1,80 +1,32 @@
 {
-  "divergence": "0.866739",
-  "field": "alpha",
-  "updated_at": "2026-12-07T09:20:15+00:00",
-  "z": -2.358,
+  "divergence": "1.032505",
+  "field": "beta",
+  "updated_at": "2026-12-07T23:07:51+00:00",
+  "z": -0.662,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 161,
+  "new_stories": 360,
   "climate": {
-    "fast": -0.5782,
-    "slow": -0.5077,
-    "normal": -0.4728,
+    "fast": -0.4881,
+    "slow": -0.4973,
+    "normal": -0.4731,
     "spread": 0.03
   },
   "top_stories_24h": [
     {
-      "title": "Aid Workers Killed: Two Ebola supply workers die in attack; violence hampers outbreak response",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/congo-violence-two-ebola-aid-workers-killed-in-armed-attack-who-chief-says/articleshow/136505781.cms",
-      "valence": -0.991,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "Death toll from attacks in central Nigeria rises to 80, local official says",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/death-toll-from-attacks-in-central-nigeria-rises-to-80-local-official-says",
-      "valence": -0.987,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "A surfer was killed in a suspected shark attack in southeastern Australia",
+      "title": "Colombia races to counter a surge in drone bomb attacks by armed groups",
       "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/surfer-killed-suspected-shark-attack-southeastern-australia-138700116",
+      "link": "https://abcnews.com/International/wireStory/colombia-races-counter-surge-drone-bomb-attacks-armed-138716684",
       "valence": -0.935,
-      "impact": 1.0,
-      "outlets": 4
-    },
-    {
-      "title": "22-year-old surfer killed in shark attack at Australia's Narooma beach; fifth fatal attack this year",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/22-year-old-surfer-killed-in-shark-attack-at-australias-narooma-beach-fifth-fatal-attack-this-year/articleshow/136504632.cms",
-      "valence": -0.987,
-      "impact": 0.973,
-      "outlets": 1
-    },
-    {
-      "title": "WHO: Escalating violence in the DR Congo threatens efforts to contain Ebola outbreak",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak",
-      "valence": -0.905,
       "impact": 1.0,
       "outlets": 2
     },
     {
-      "title": "Colombia’s peace deal is 10 years old. Its war economy never left",
-      "source": "TheConversation",
-      "link": "https://theconversation.com/colombias-peace-deal-is-10-years-old-its-war-economy-never-left-297928",
-      "valence": 0.834,
-      "impact": 0.996,
-      "outlets": 1
-    },
-    {
-      "title": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+      "title": "Thomas Begay, who used Navajo to help the US win World War II, dies at 101",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/united-states/thomas-begay-who-used-navajo-to-help-win-world-war-ii-dies-at-101",
       "valence": -0.935,
-      "impact": 0.94,
-      "outlets": 1
-    },
-    {
-      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-      "valence": -0.935,
-      "impact": 0.94,
+      "impact": 0.95,
       "outlets": 1
     },
     {
@@ -86,17 +38,65 @@
       "outlets": 1
     },
     {
-      "title": "Pope Leo condemns attacks on Ukrainian civilians, urges Gaza flood relief",
+      "title": "Mercy killing or murder? French court acquits 80-year-old who killed his gravely ill wife",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/europe/this-was-an-act-of-love-he-killed-his-gravely-ill-wife-in-2021-a-french-court-has-acquitted-the-80-year-old-husband-for-the-second-time/articleshow/136514044.cms",
+      "valence": -0.947,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
+      "source": "CBC",
+      "link": "https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727?cmp=rss",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "Malaysia begins second round of migrant repatriations to war-torn Myanmar",
+      "source": "France24",
+      "link": "https://www.france24.com/en/asia-pacific/20261207-malaysia-begins-second-round-of-migrant-repatriations-to-war-torn-myanmar",
+      "valence": -0.762,
+      "impact": 1.0,
+      "outlets": 4
+    },
+    {
+      "title": "NATO's eastern positions not up for discussion in any peace talks, Rutte says",
       "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/europe/pope-leo-condemns-attacks-on-ukrainian-civilians-urges-gaza-flood-relief",
-      "valence": -0.885,
-      "impact": 0.957,
+      "link": "https://www.straitstimes.com/world/europe/natos-eastern-positions-not-up-for-discussion-in-any-peace-talks-rutte-says",
+      "valence": 0.905,
+      "impact": 0.895,
+      "outlets": 1
+    },
+    {
+      "title": "Nearly 80 soldiers killed in Somalia as clashes enter second day",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/80-soldiers-killed-somalia-clashes-enter-day-138721030",
+      "valence": -0.716,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
+      "title": "Bear shot dead in Gunma Prefecture after attacks on local residents",
+      "source": "JapanTimes",
+      "link": "https://www.japantimes.co.jp/news/2026/12/07/japan/bear-shot-gunma/",
+      "valence": -0.922,
+      "impact": 0.88,
+      "outlets": 1
+    },
+    {
+      "title": "Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/07/syrias-polio-outbreak-revives-fears-of-cross-border-epidemics-in-northern-lebanon",
+      "valence": -0.905,
+      "impact": 0.88,
       "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 37,
+    "live": 38,
     "total": 38
   }
 }
