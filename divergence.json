@@ -1,15 +1,15 @@
 {
-  "divergence": "1.018302",
-  "field": "beta",
-  "updated_at": "2026-12-07T00:51:46+00:00",
-  "z": -1.247,
+  "divergence": "0.866739",
+  "field": "alpha",
+  "updated_at": "2026-12-07T09:20:15+00:00",
+  "z": -2.358,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 108,
+  "new_stories": 161,
   "climate": {
-    "fast": -0.5242,
-    "slow": -0.4946,
-    "normal": -0.4722,
+    "fast": -0.5782,
+    "slow": -0.5077,
+    "normal": -0.4728,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -46,14 +46,6 @@
       "outlets": 1
     },
     {
-      "title": "Market building collapses in Indonesia’s East Java, leaving three dead and others feared trapped",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/market-building-collapses-in-indonesia-east-java-leaving-several-dead-december-6-2026/article71783131.ece",
-      "valence": -0.922,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
       "title": "WHO: Escalating violence in the DR Congo threatens efforts to contain Ebola outbreak",
       "source": "Euronews",
       "link": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak",
@@ -81,6 +73,14 @@
       "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
       "source": "Guardian",
       "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+      "valence": -0.935,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
+      "title": "Massive 2,000kg car bomb behind Pak Reko Diq mine attack that put 1,700 people at risk",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/pakistan/massive-2000kg-car-bomb-behind-pakistans-reko-diq-mine-attack-that-put-1700-people-at-risk/articleshow/136516068.cms",
       "valence": -0.935,
       "impact": 0.94,
       "outlets": 1
