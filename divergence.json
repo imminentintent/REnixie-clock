@@ -1,15 +1,15 @@
 {
-  "divergence": "0.932528",
-  "field": "alpha",
-  "updated_at": "2026-12-06T18:48:57+00:00",
-  "z": -2.175,
+  "divergence": "1.018302",
+  "field": "beta",
+  "updated_at": "2026-12-07T00:51:46+00:00",
+  "z": -1.247,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 162,
+  "new_stories": 108,
   "climate": {
-    "fast": -0.5726,
-    "slow": -0.5008,
-    "normal": -0.472,
+    "fast": -0.5242,
+    "slow": -0.4946,
+    "normal": -0.4722,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -54,14 +54,6 @@
       "outlets": 2
     },
     {
-      "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
-      "valence": -0.905,
-      "impact": 1.0,
-      "outlets": 5
-    },
-    {
       "title": "WHO: Escalating violence in the DR Congo threatens efforts to contain Ebola outbreak",
       "source": "Euronews",
       "link": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak",
@@ -70,12 +62,12 @@
       "outlets": 2
     },
     {
-      "title": "U.S. Embassy issues warning over gang attack threats in Guatemala City",
-      "source": "CBSNews",
-      "link": "https://www.cbsnews.com/news/guatemala-city-ms-13-gang-attack-warning/",
-      "valence": -0.834,
-      "impact": 1.0,
-      "outlets": 2
+      "title": "Colombia’s peace deal is 10 years old. Its war economy never left",
+      "source": "TheConversation",
+      "link": "https://theconversation.com/colombias-peace-deal-is-10-years-old-its-war-economy-never-left-297928",
+      "valence": 0.834,
+      "impact": 0.996,
+      "outlets": 1
     },
     {
       "title": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
@@ -92,11 +84,19 @@
       "valence": -0.935,
       "impact": 0.94,
       "outlets": 1
+    },
+    {
+      "title": "Pope Leo condemns attacks on Ukrainian civilians, urges Gaza flood relief",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/europe/pope-leo-condemns-attacks-on-ukrainian-civilians-urges-gaza-flood-relief",
+      "valence": -0.885,
+      "impact": 0.957,
+      "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
