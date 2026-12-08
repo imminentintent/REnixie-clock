@@ -1,15 +1,15 @@
 {
-  "divergence": "1.032505",
+  "divergence": "1.031407",
   "field": "beta",
-  "updated_at": "2026-12-07T23:07:51+00:00",
-  "z": -0.662,
+  "updated_at": "2026-12-08T08:24:43+00:00",
+  "z": -0.707,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 360,
+  "new_stories": 216,
   "climate": {
-    "fast": -0.4881,
-    "slow": -0.4973,
-    "normal": -0.4731,
+    "fast": -0.4913,
+    "slow": -0.4972,
+    "normal": -0.4732,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -22,27 +22,35 @@
       "outlets": 2
     },
     {
+      "title": "Attacks on water systems are now a common feature of war",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
+      "valence": -0.947,
+      "impact": 0.97,
+      "outlets": 1
+    },
+    {
+      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says",
+      "source": "CNA",
+      "link": "https://www.channelnewsasia.com/asia/indonesia-evacuates-papua-riots-military-6620946",
+      "valence": -0.885,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
+      "title": "Afghan authorities say Pakistani airstrike kills 3 security personnel",
+      "source": "CNA",
+      "link": "https://www.channelnewsasia.com/asia/afghan-authorities-say-pakistani-airstrike-kills-3-security-personnel-6631821",
+      "valence": -0.956,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
       "title": "Thomas Begay, who used Navajo to help the US win World War II, dies at 101",
       "source": "StraitsTimes",
       "link": "https://www.straitstimes.com/world/united-states/thomas-begay-who-used-navajo-to-help-win-world-war-ii-dies-at-101",
       "valence": -0.935,
       "impact": 0.95,
-      "outlets": 1
-    },
-    {
-      "title": "Massive 2,000kg car bomb behind Pak Reko Diq mine attack that put 1,700 people at risk",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/pakistan/massive-2000kg-car-bomb-behind-pakistans-reko-diq-mine-attack-that-put-1700-people-at-risk/articleshow/136516068.cms",
-      "valence": -0.935,
-      "impact": 0.94,
-      "outlets": 1
-    },
-    {
-      "title": "Mercy killing or murder? French court acquits 80-year-old who killed his gravely ill wife",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/europe/this-was-an-act-of-love-he-killed-his-gravely-ill-wife-in-2021-a-french-court-has-acquitted-the-80-year-old-husband-for-the-second-time/articleshow/136514044.cms",
-      "valence": -0.947,
-      "impact": 0.91,
       "outlets": 1
     },
     {
@@ -54,12 +62,12 @@
       "outlets": 1
     },
     {
-      "title": "Malaysia begins second round of migrant repatriations to war-torn Myanmar",
+      "title": "Amnesty honours ‘extraordinary conscience’ of Gaza war critics",
       "source": "France24",
-      "link": "https://www.france24.com/en/asia-pacific/20261207-malaysia-begins-second-round-of-migrant-repatriations-to-war-torn-myanmar",
+      "link": "https://www.france24.com/en/middle-east/20261208-amnesty-hands-rights-prize-to-critics-of-israel-s-gaza-war",
       "valence": -0.762,
       "impact": 1.0,
-      "outlets": 4
+      "outlets": 2
     },
     {
       "title": "NATO's eastern positions not up for discussion in any peace talks, Rutte says",
@@ -78,17 +86,9 @@
       "outlets": 2
     },
     {
-      "title": "Bear shot dead in Gunma Prefecture after attacks on local residents",
+      "title": "Ex-SDF member sentenced to death over 2018 police box attack",
       "source": "JapanTimes",
-      "link": "https://www.japantimes.co.jp/news/2026/12/07/japan/bear-shot-gunma/",
-      "valence": -0.922,
-      "impact": 0.88,
-      "outlets": 1
-    },
-    {
-      "title": "Syria's polio outbreak revives fears of cross-border epidemics in northern Lebanon",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/07/syrias-polio-outbreak-revives-fears-of-cross-border-epidemics-in-northern-lebanon",
+      "link": "https://www.japantimes.co.jp/news/2026/12/08/japan/crime-legal/ex-sdf-death-penalty-ruling/",
       "valence": -0.905,
       "impact": 0.88,
       "outlets": 1
@@ -96,7 +96,7 @@
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
