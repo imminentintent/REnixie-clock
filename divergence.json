@@ -1,25 +1,57 @@
 {
-  "divergence": "1.031407",
+  "divergence": "1.015169",
   "field": "beta",
-  "updated_at": "2026-12-08T08:24:43+00:00",
-  "z": -0.707,
+  "updated_at": "2026-12-08T20:41:33+00:00",
+  "z": -1.376,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 216,
+  "new_stories": 357,
   "climate": {
-    "fast": -0.4913,
-    "slow": -0.4972,
-    "normal": -0.4732,
+    "fast": -0.5244,
+    "slow": -0.5046,
+    "normal": -0.4737,
     "spread": 0.03
   },
   "top_stories_24h": [
     {
-      "title": "Colombia races to counter a surge in drone bomb attacks by armed groups",
+      "title": "Over three dozen terrorists killed in strike on terror camp in Afghanistan: Pakistan",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/over-three-dozen-terrorists-killed-in-strike-on-terror-camp-in-afghanistan-pakistan/article71792675.ece",
+      "valence": -0.991,
+      "impact": 0.988,
+      "outlets": 1
+    },
+    {
+      "title": "Pakistan airstrike on Afghanistan security post kills 3 and wounds 4, official says",
       "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/colombia-races-counter-surge-drone-bomb-attacks-armed-138716684",
-      "valence": -0.935,
+      "link": "https://abcnews.com/International/wireStory/pakistan-airstrike-afghanistan-security-post-kills-3-wounds-138746405",
+      "valence": -0.956,
       "impact": 1.0,
       "outlets": 2
+    },
+    {
+      "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss",
+      "valence": -0.964,
+      "impact": 0.995,
+      "outlets": 1
+    },
+    {
+      "title": "Pakistan attacks Afghan site after terror attack on mine project",
+      "source": "DW",
+      "link": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf",
+      "valence": -0.987,
+      "impact": 0.982,
+      "outlets": 1
+    },
+    {
+      "title": "Indian-origin Princeton student Aditi Rao under fire for comments on Jacky Liang's death: Cops would have killed the teens who attacked him",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-princeton-student-aditi-rao-under-fire-for-comments-on-jacky-liangs-death-cops-would-have-killed-the-teens-who-attacked-him/articleshow/136568653.cms",
+      "valence": -0.984,
+      "impact": 0.964,
+      "outlets": 1
     },
     {
       "title": "Attacks on water systems are now a common feature of war",
@@ -46,17 +78,9 @@
       "outlets": 1
     },
     {
-      "title": "Thomas Begay, who used Navajo to help the US win World War II, dies at 101",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/united-states/thomas-begay-who-used-navajo-to-help-win-world-war-ii-dies-at-101",
-      "valence": -0.935,
-      "impact": 0.95,
-      "outlets": 1
-    },
-    {
-      "title": "'Horrific' NYC subway attack that killed Chinese man sparks global outcry",
-      "source": "CBC",
-      "link": "https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727?cmp=rss",
+      "title": "Survivors of Nigeria’s Plateau attacks say soldiers failed to help as gunmen killed dozens",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/survivors-nigerias-plateau-attacks-soldiers-failed-gunmen-killed-138758813",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
@@ -68,30 +92,6 @@
       "valence": -0.762,
       "impact": 1.0,
       "outlets": 2
-    },
-    {
-      "title": "NATO's eastern positions not up for discussion in any peace talks, Rutte says",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/europe/natos-eastern-positions-not-up-for-discussion-in-any-peace-talks-rutte-says",
-      "valence": 0.905,
-      "impact": 0.895,
-      "outlets": 1
-    },
-    {
-      "title": "Nearly 80 soldiers killed in Somalia as clashes enter second day",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/80-soldiers-killed-somalia-clashes-enter-day-138721030",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "Ex-SDF member sentenced to death over 2018 police box attack",
-      "source": "JapanTimes",
-      "link": "https://www.japantimes.co.jp/news/2026/12/08/japan/crime-legal/ex-sdf-death-penalty-ruling/",
-      "valence": -0.905,
-      "impact": 0.88,
-      "outlets": 1
     }
   ],
   "version": "1.0",
