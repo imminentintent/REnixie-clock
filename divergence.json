@@ -1,58 +1,18 @@
 {
-  "divergence": "0.950114",
-  "field": "alpha",
-  "updated_at": "2026-12-09T05:16:25+00:00",
-  "z": -2.128,
+  "divergence": "1.038757",
+  "field": "beta",
+  "updated_at": "2026-12-09T19:14:06+00:00",
+  "z": -0.405,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 204,
+  "new_stories": 417,
   "climate": {
-    "fast": -0.5604,
-    "slow": -0.5148,
-    "normal": -0.4743,
+    "fast": -0.4731,
+    "slow": -0.4997,
+    "normal": -0.4744,
     "spread": 0.03
   },
   "top_stories_24h": [
-    {
-      "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
-      "source": "UNNews",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168955",
-      "valence": -0.996,
-      "impact": 0.996,
-      "outlets": 1
-    },
-    {
-      "title": "Over three dozen terrorists killed in strike on terror camp in Afghanistan: Pakistan",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/over-three-dozen-terrorists-killed-in-strike-on-terror-camp-in-afghanistan-pakistan/article71792675.ece",
-      "valence": -0.991,
-      "impact": 0.988,
-      "outlets": 1
-    },
-    {
-      "title": "Pakistan airstrike on Afghanistan security post kills 3 and wounds 4, official says",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/pakistan-airstrike-afghanistan-security-post-kills-3-wounds-138746405",
-      "valence": -0.956,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss",
-      "valence": -0.964,
-      "impact": 0.995,
-      "outlets": 1
-    },
-    {
-      "title": "Pakistan attacks Afghan site after terror attack on mine project",
-      "source": "DW",
-      "link": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf",
-      "valence": -0.987,
-      "impact": 0.982,
-      "outlets": 1
-    },
     {
       "title": "Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower",
       "source": "AlJazeera",
@@ -70,14 +30,6 @@
       "outlets": 2
     },
     {
-      "title": "Indian-origin Princeton student Aditi Rao under fire for comments on Jacky Liang's death: Cops would have killed the teens who attacked him",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-princeton-student-aditi-rao-under-fire-for-comments-on-jacky-liangs-death-cops-would-have-killed-the-teens-who-attacked-him/articleshow/136568653.cms",
-      "valence": -0.984,
-      "impact": 0.964,
-      "outlets": 1
-    },
-    {
       "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
@@ -86,12 +38,60 @@
       "outlets": 1
     },
     {
-      "title": "Attacks on water systems are now a common feature of war",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
-      "valence": -0.947,
-      "impact": 0.97,
+      "title": "Israeli airstrike kills two in Gaza as heavy rains soak tent encampments",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/middle-east/israeli-airstrike-kills-two-in-gaza-as-heavy-rains-soak-tent-encampments",
+      "valence": -0.956,
+      "impact": 0.94,
       "outlets": 1
+    },
+    {
+      "title": "ChatGPT safeguards failed within seconds: Canada mass shooting complaint",
+      "source": "JapanTimes",
+      "link": "https://www.japantimes.co.jp/business/2026/12/09/tech/chatgpt-safeguards-canada-mass-shooting/",
+      "valence": -0.947,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
+      "title": "Child among three killed in Israeli attacks on Gaza",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "Eight killed in Ukrainian attack on Russia's Taganrog, governor says",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/europe/eight-killed-in-ukrainian-attack-on-russias-taganrog-governor-says",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "Afghanistan claims retaliatory airstrikes on Pakistan after deadly strike in Nimroz",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/south-asia/afghanistan-claims-retaliatory-airstrikes-on-pakistan-after-deadly-strike-in-nimroz/articleshow/136573639.cms",
+      "valence": -0.762,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
+      "title": "New York boosts National Guard, police presence on subway after teens charged in killing Jacky Liang",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/united-states/new-york-boosts-national-guard-police-presence-on-subway-after-teens-charged-in-killing",
+      "valence": -0.716,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
+      "title": "Storms tear through Paraguay's capital, killing at least 8 and cutting power",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/storms-tear-paraguays-capital-killing-8-cutting-power-138789499",
+      "valence": -0.716,
+      "impact": 1.0,
+      "outlets": 3
     }
   ],
   "version": "1.0",
