@@ -1,40 +1,24 @@
 {
-  "divergence": "1.038757",
+  "divergence": "1.037147",
   "field": "beta",
-  "updated_at": "2026-12-09T19:14:06+00:00",
-  "z": -0.405,
+  "updated_at": "2026-12-10T08:28:14+00:00",
+  "z": -0.471,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 417,
+  "new_stories": 315,
   "climate": {
-    "fast": -0.4731,
-    "slow": -0.4997,
-    "normal": -0.4744,
+    "fast": -0.4793,
+    "slow": -0.4978,
+    "normal": -0.4746,
     "spread": 0.03
   },
   "top_stories_24h": [
     {
-      "title": "Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
-      "valence": -0.98,
-      "impact": 0.985,
-      "outlets": 1
-    },
-    {
-      "title": "Shooting at dental clinic in Hiroshima leaves two men dead",
-      "source": "JapanTimes",
-      "link": "https://www.japantimes.co.jp/news/2026/12/09/japan/crime-legal/hiroshima-dental-clinic-shooting/",
-      "valence": -0.922,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
-      "valence": -0.956,
-      "impact": 0.97,
+      "title": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran",
+      "source": "NYTimes",
+      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+      "valence": -0.935,
+      "impact": 0.96,
       "outlets": 1
     },
     {
@@ -46,9 +30,9 @@
       "outlets": 1
     },
     {
-      "title": "ChatGPT safeguards failed within seconds: Canada mass shooting complaint",
-      "source": "JapanTimes",
-      "link": "https://www.japantimes.co.jp/business/2026/12/09/tech/chatgpt-safeguards-canada-mass-shooting/",
+      "title": "What part did ChatGPT play in Canadian mass shooting?",
+      "source": "DW",
+      "link": "https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856?maca=en-rss-en-world-4025-rdf",
       "valence": -0.947,
       "impact": 0.94,
       "outlets": 1
@@ -70,20 +54,20 @@
       "outlets": 1
     },
     {
-      "title": "Afghanistan claims retaliatory airstrikes on Pakistan after deadly strike in Nimroz",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/south-asia/afghanistan-claims-retaliatory-airstrikes-on-pakistan-after-deadly-strike-in-nimroz/articleshow/136573639.cms",
-      "valence": -0.762,
-      "impact": 1.0,
-      "outlets": 2
+      "title": "Ukraine, US and Europe weigh peace talks with Russia",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+      "valence": 0.905,
+      "impact": 0.895,
+      "outlets": 1
     },
     {
-      "title": "New York boosts National Guard, police presence on subway after teens charged in killing Jacky Liang",
+      "title": "Ukraine, US and European negotiators discuss further peace talks, security guarantees",
       "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/united-states/new-york-boosts-national-guard-police-presence-on-subway-after-teens-charged-in-killing",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 2
+      "link": "https://www.straitstimes.com/world/europe/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security-guarantees",
+      "valence": 0.905,
+      "impact": 0.895,
+      "outlets": 1
     },
     {
       "title": "Storms tear through Paraguay's capital, killing at least 8 and cutting power",
@@ -92,11 +76,27 @@
       "valence": -0.716,
       "impact": 1.0,
       "outlets": 3
+    },
+    {
+      "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/gunmen-kill-teacher-kidnap-25-students-north-central-138798254",
+      "valence": -0.716,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
+      "title": "Dead people's claims, changed bank details: AI cyberattacks hit US portals in 17 states",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/us/dead-peoples-claims-changed-bank-details-ai-cyberattacks-hit-us-portals-in-17-states/articleshow/136610008.cms",
+      "valence": -0.922,
+      "impact": 0.88,
+      "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
