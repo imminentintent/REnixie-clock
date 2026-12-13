@@ -1,15 +1,15 @@
 {
-  "divergence": "1.003889",
+  "divergence": "1.030409",
   "field": "beta",
-  "updated_at": "2026-12-12T09:04:34+00:00",
-  "z": -1.84,
+  "updated_at": "2026-12-13T01:23:42+00:00",
+  "z": -0.748,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 286,
+  "new_stories": 227,
   "climate": {
-    "fast": -0.5491,
-    "slow": -0.5124,
-    "normal": -0.4764,
+    "fast": -0.4924,
+    "slow": -0.5052,
+    "normal": -0.4767,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -22,12 +22,12 @@
       "outlets": 3
     },
     {
-      "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-      "valence": -0.947,
+      "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+      "source": "France24",
+      "link": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
+      "valence": -0.922,
       "impact": 1.0,
-      "outlets": 9
+      "outlets": 5
     },
     {
       "title": "What we know about the death of Jacky Liang Jiecai, Chinese chef killed in New York subway attack",
@@ -38,18 +38,10 @@
       "outlets": 1
     },
     {
-      "title": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
-      "source": "France24",
-      "link": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
-      "valence": -0.956,
-      "impact": 0.97,
-      "outlets": 1
-    },
-    {
-      "title": "Iran war live: Fierce fighting around Taiz as Houthi missiles target Riyadh",
+      "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
       "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
-      "valence": -0.947,
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+      "valence": -0.956,
       "impact": 0.97,
       "outlets": 1
     },
@@ -62,41 +54,49 @@
       "outlets": 10
     },
     {
-      "title": "EU targets Russian athletes in new sanctions over war in Ukraine",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/europe/eu-envoys-agree-new-russia-sanctions-banning-russian-combatants-and-athletes",
-      "valence": -0.905,
-      "impact": 0.95,
-      "outlets": 1
-    },
-    {
-      "title": "Head of nuclear watchdog calls war with Iran a ‘waste of time’",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/middle-east/head-of-nuclear-watchdog-calls-war-with-iran-a-waste-of-time1",
-      "valence": -0.885,
-      "impact": 0.96,
-      "outlets": 1
-    },
-    {
-      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
-      "source": "UNNews",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-      "valence": -0.922,
+      "title": "Several killed in Serbia explosions",
+      "source": "France24",
+      "link": "https://www.france24.com/en/video/20261212-several-killed-in-serbia-explosions",
+      "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
     },
     {
-      "title": "Gunman with swastika kills one at U.S. mosque before being shot dead",
-      "source": "JapanTimes",
-      "link": "https://www.japantimes.co.jp/news/2026/12/12/world/crime-legal/gunman-us-mosque-shooting/",
+      "title": "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/article71809005.ece",
       "valence": -0.935,
-      "impact": 0.88,
+      "impact": 0.91,
       "outlets": 1
+    },
+    {
+      "title": "US prosecutors seek life sentence for Luigi Mangione over health insurance executive’s killing",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/united-states/us-prosecutors-seek-life-sentence-for-luigi-mangione-over-health-insurance-executives-killing",
+      "valence": -0.716,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
+      "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/middle-east/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthi-run-agency-says",
+      "valence": -0.716,
+      "impact": 1.0,
+      "outlets": 5
+    },
+    {
+      "title": "Fund-raiser for family of Chinese chef killed on New York subway tops US$12 million",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/united-states/fund-raiser-for-family-of-chinese-chef-killed-on-new-york-subway-tops-us12-million",
+      "valence": -0.716,
+      "impact": 1.0,
+      "outlets": 2
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
