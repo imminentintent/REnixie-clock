@@ -1,26 +1,18 @@
 {
-  "divergence": "1.030373",
-  "field": "beta",
-  "updated_at": "2026-12-13T14:43:55+00:00",
-  "z": -0.75,
+  "divergence": "0.921407",
+  "field": "alpha",
+  "updated_at": "2026-12-14T05:24:39+00:00",
+  "z": -2.205,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 220,
+  "new_stories": 208,
   "climate": {
-    "fast": -0.4942,
-    "slow": -0.5042,
-    "normal": -0.477,
+    "fast": -0.5673,
+    "slow": -0.519,
+    "normal": -0.4779,
     "spread": 0.03
   },
   "top_stories_24h": [
-    {
-      "title": "Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal",
-      "source": "JapanTimes",
-      "link": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-zelenskyy-peace-deal/",
-      "valence": 0.987,
-      "impact": 1.0,
-      "outlets": 2
-    },
     {
       "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
       "source": "Guardian",
@@ -28,6 +20,14 @@
       "valence": -0.984,
       "impact": 1.0,
       "outlets": 11
+    },
+    {
+      "title": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital",
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital",
+      "valence": -0.991,
+      "impact": 0.994,
+      "outlets": 1
     },
     {
       "title": "'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast",
@@ -38,20 +38,12 @@
       "outlets": 1
     },
     {
-      "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
-      "source": "France24",
-      "link": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
-      "valence": -0.922,
+      "title": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/united-states/man-killed-suspect-flees-after-shooting-at-indiana-shopping-mall-prompts-university-lockdown",
+      "valence": -0.935,
       "impact": 1.0,
-      "outlets": 5
-    },
-    {
-      "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
-      "valence": -0.956,
-      "impact": 0.97,
-      "outlets": 1
+      "outlets": 2
     },
     {
       "title": "Her father and brother were killed in Duterte's drug war. She went to the ICC to see him face justice",
@@ -62,36 +54,44 @@
       "outlets": 1
     },
     {
-      "title": "Several killed in Serbia explosions",
-      "source": "France24",
-      "link": "https://www.france24.com/en/video/20261212-several-killed-in-serbia-explosions",
-      "valence": -0.935,
-      "impact": 0.91,
+      "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+      "valence": -0.947,
+      "impact": 0.97,
       "outlets": 1
     },
     {
-      "title": "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/article71809005.ece",
-      "valence": -0.935,
-      "impact": 0.91,
+      "title": "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe",
+      "source": "SkyNews",
+      "link": "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561",
+      "valence": -0.947,
+      "impact": 0.97,
       "outlets": 1
     },
     {
-      "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/middle-east/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthi-run-agency-says",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 5
+      "title": "Indonesia military helicopter crash kills six soldiers, injures another",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss",
+      "valence": -0.97,
+      "impact": 0.928,
+      "outlets": 1
     },
     {
-      "title": "Fund-raiser for family of Chinese chef killed on New York subway tops US$12 million",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/united-states/fund-raiser-for-family-of-chinese-chef-killed-on-new-york-subway-tops-us12-million",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 2
+      "title": "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/video/2026/12/13/serbia-smoke-still-rises-over-baric-a-day-after-blasts-kill-13-and-injure-1800",
+      "valence": -0.97,
+      "impact": 0.928,
+      "outlets": 1
+    },
+    {
+      "title": "At least seven Palestinians, including one child, killed in Israeli attacks across Gaza, civil defence says",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
     }
   ],
   "version": "1.0",
