@@ -1,41 +1,25 @@
 {
-  "divergence": "0.921407",
-  "field": "alpha",
-  "updated_at": "2026-12-14T05:24:39+00:00",
-  "z": -2.205,
+  "divergence": "1.031562",
+  "field": "beta",
+  "updated_at": "2026-12-14T23:05:52+00:00",
+  "z": -0.701,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 208,
+  "new_stories": 394,
   "climate": {
-    "fast": -0.5673,
-    "slow": -0.519,
-    "normal": -0.4779,
+    "fast": -0.4902,
+    "slow": -0.5077,
+    "normal": -0.4783,
     "spread": 0.03
   },
   "top_stories_24h": [
     {
-      "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-      "valence": -0.984,
+      "title": "Kuwait condemns ‘dangerous escalation’ after Iranian drone attack",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece",
+      "valence": -0.964,
       "impact": 1.0,
-      "outlets": 11
-    },
-    {
-      "title": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital",
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital",
-      "valence": -0.991,
-      "impact": 0.994,
-      "outlets": 1
-    },
-    {
-      "title": "'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast",
-      "source": "SpaceCom",
-      "link": "https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast",
-      "valence": -0.984,
-      "impact": 0.976,
-      "outlets": 1
+      "outlets": 2
     },
     {
       "title": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
@@ -46,11 +30,11 @@
       "outlets": 2
     },
     {
-      "title": "Her father and brother were killed in Duterte's drug war. She went to the ICC to see him face justice",
-      "source": "CBC",
-      "link": "https://www.cbc.ca/news/world/duterte-drug-war-victim-father-brother-killed-icc-trial-9.7456387?cmp=rss",
-      "valence": -0.956,
-      "impact": 0.97,
+      "title": "Two people dead after hostage standoff and police shooting in San Francisco",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/14/san-francisco-hostage-shooting",
+      "valence": -0.984,
+      "impact": 0.952,
       "outlets": 1
     },
     {
@@ -62,27 +46,43 @@
       "outlets": 1
     },
     {
-      "title": "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe",
-      "source": "SkyNews",
-      "link": "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561",
-      "valence": -0.947,
-      "impact": 0.97,
+      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+      "valence": -0.935,
+      "impact": 0.96,
       "outlets": 1
     },
     {
-      "title": "Indonesia military helicopter crash kills six soldiers, injures another",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss",
-      "valence": -0.97,
-      "impact": 0.928,
-      "outlets": 1
-    },
-    {
-      "title": "Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800",
+      "title": "Crowds fall silent on Australia's Bondi Beach to remember mass shooting one year on",
       "source": "Euronews",
-      "link": "https://www.euronews.com/video/2026/12/13/serbia-smoke-still-rises-over-baric-a-day-after-blasts-kill-13-and-injure-1800",
-      "valence": -0.97,
-      "impact": 0.928,
+      "link": "https://www.euronews.com/2026/12/14/crowds-fall-silent-on-australias-bondi-beach-to-remember-mass-shooting-one-year-on",
+      "valence": -0.947,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
+      "title": "Powerful 5.8 magnitude earthquake kills at least 62 people in China's northwestern Gansu province",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
+      "valence": -0.947,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
+      "title": "A Teenage Hero of a Terrorist Attack Seeks a New Mission and Purpose",
+      "source": "NYTimes",
+      "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+      "valence": -0.935,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
+      "title": "Russia likely to escalate attacks on Ukraine, avoid war with NATO: UK intelligence",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979",
+      "valence": -0.8,
+      "impact": 0.991,
       "outlets": 1
     },
     {
@@ -96,7 +96,7 @@
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
