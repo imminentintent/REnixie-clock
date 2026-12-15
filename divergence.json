@@ -1,33 +1,25 @@
 {
-  "divergence": "1.031562",
+  "divergence": "1.055924",
   "field": "beta",
-  "updated_at": "2026-12-14T23:05:52+00:00",
-  "z": -0.701,
+  "updated_at": "2026-12-15T16:54:18+00:00",
+  "z": 0.302,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 394,
+  "new_stories": 385,
   "climate": {
-    "fast": -0.4902,
-    "slow": -0.5077,
-    "normal": -0.4783,
+    "fast": -0.4454,
+    "slow": -0.4931,
+    "normal": -0.4781,
     "spread": 0.03
   },
   "top_stories_24h": [
     {
-      "title": "Kuwait condemns ‘dangerous escalation’ after Iranian drone attack",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece",
+      "title": "From Cold War to Star Wars: Is space the next battlefield?",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/from-cold-war-to-star-wars-is-space-the-next-battlefield?traffic_source=rss",
       "valence": -0.964,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/united-states/man-killed-suspect-flees-after-shooting-at-indiana-shopping-mall-prompts-university-lockdown",
-      "valence": -0.935,
-      "impact": 1.0,
-      "outlets": 2
+      "impact": 0.99,
+      "outlets": 1
     },
     {
       "title": "Two people dead after hostage standoff and police shooting in San Francisco",
@@ -38,35 +30,19 @@
       "outlets": 1
     },
     {
-      "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
-      "valence": -0.947,
-      "impact": 0.97,
-      "outlets": 1
-    },
-    {
-      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-      "valence": -0.935,
-      "impact": 0.96,
-      "outlets": 1
-    },
-    {
-      "title": "Crowds fall silent on Australia's Bondi Beach to remember mass shooting one year on",
+      "title": "More than 50 injured in explosion during village festival in Colombia",
       "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/14/crowds-fall-silent-on-australias-bondi-beach-to-remember-mass-shooting-one-year-on",
-      "valence": -0.947,
-      "impact": 0.94,
-      "outlets": 1
+      "link": "https://www.euronews.com/2026/12/15/more-than-50-injured-in-explosion-at-village-festival-in-colombia",
+      "valence": -0.862,
+      "impact": 1.0,
+      "outlets": 2
     },
     {
-      "title": "Powerful 5.8 magnitude earthquake kills at least 62 people in China's northwestern Gansu province",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
-      "valence": -0.947,
-      "impact": 0.94,
+      "title": "Two killed, eight injured in blast outside police station in Pakistan's Sindh",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/two-killed-eight-injured-in-blast-outside-police-station-in-pakistans-sindh/article71817784.ece",
+      "valence": -0.97,
+      "impact": 0.928,
       "outlets": 1
     },
     {
@@ -78,25 +54,49 @@
       "outlets": 1
     },
     {
-      "title": "Russia likely to escalate attacks on Ukraine, avoid war with NATO: UK intelligence",
+      "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
       "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979",
-      "valence": -0.8,
-      "impact": 0.991,
-      "outlets": 1
-    },
-    {
-      "title": "At least seven Palestinians, including one child, killed in Israeli attacks across Gaza, civil defence says",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
+      "link": "https://abcnews.com/International/wireStory/india-coal-mine-explosion-kills-2-people-leaves-138896871",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
+    },
+    {
+      "title": "Ukraine prisoners en route to Belarus for what could be largest POW exchange of the war",
+      "source": "CBC",
+      "link": "https://www.cbc.ca/news/world/russia-ukraine-2-day-prisoner-exchange-9.7461961?cmp=rss",
+      "valence": -0.762,
+      "impact": 1.0,
+      "outlets": 8
+    },
+    {
+      "title": "Judge rules that 17-year-old charged in Brooklyn subway killing should be tried in adult court",
+      "source": "CNA",
+      "link": "https://www.channelnewsasia.com/world/jacky-liang-murder-acccused-plead-not-guilty-new-york-6715886",
+      "valence": -0.716,
+      "impact": 1.0,
+      "outlets": 3
+    },
+    {
+      "title": "Colombia seeks to extradite suspects to U.S. over alleged plot to kill president",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/colombia-seeks-to-extradite-suspects-to-us-over-alleged-plot-to-kill-president/article71815548.ece",
+      "valence": -0.716,
+      "impact": 1.0,
+      "outlets": 3
+    },
+    {
+      "title": "Putin says Russia is ready to work with Ukraine, US and Europe on peace settlement",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/united-states/putin-says-russia-is-ready-to-work-with-ukraine-us-and-europe-on-peace-settlement",
+      "valence": 0.664,
+      "impact": 1.0,
+      "outlets": 2
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 37,
+    "live": 38,
     "total": 38
   }
 }
