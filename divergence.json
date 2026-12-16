@@ -1,15 +1,15 @@
 {
-  "divergence": "1.053712",
+  "divergence": "1.058833",
   "field": "beta",
-  "updated_at": "2026-12-16T07:50:28+00:00",
-  "z": 0.211,
+  "updated_at": "2026-12-16T18:36:22+00:00",
+  "z": 0.421,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 336,
+  "new_stories": 397,
   "climate": {
-    "fast": -0.4555,
-    "slow": -0.4882,
-    "normal": -0.4781,
+    "fast": -0.4488,
+    "slow": -0.4821,
+    "normal": -0.4779,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -30,20 +30,36 @@
       "outlets": 3
     },
     {
-      "title": "From Cold War to Star Wars: Is space the next battlefield?",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/from-cold-war-to-star-wars-is-space-the-next-battlefield?traffic_source=rss",
-      "valence": -0.964,
-      "impact": 0.99,
-      "outlets": 1
-    },
-    {
       "title": "Charges filed over 2010 New Zealand mine explosion that killed 29, police say",
       "source": "ABCNews",
       "link": "https://abcnews.com/International/wireStory/manslaughter-charges-filed-2010-new-zealand-mine-explosion-138959078",
       "valence": -0.935,
       "impact": 1.0,
       "outlets": 4
+    },
+    {
+      "title": "Sudanese mothers despair as hungry children die in a country upended by war and drought",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/children-dying-hunger-sudan-war-drought-cuts-aid-138964829",
+      "valence": -0.98,
+      "impact": 0.975,
+      "outlets": 1
+    },
+    {
+      "title": "Zimbabwe mine collapse death toll climbs to 9 as search ends",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/zimbabwe-mine-collapse-death-toll-climbs-9-search-138974738",
+      "valence": -0.987,
+      "impact": 0.968,
+      "outlets": 1
+    },
+    {
+      "title": "2 air traffic controllers fired after jet-truck crash that killed 2 Air Canada pilots",
+      "source": "CBC",
+      "link": "https://www.cbc.ca/news/world/laguardia-controllers-fired-deadly-crash-9.7463378?cmp=rss",
+      "valence": -0.922,
+      "impact": 1.0,
+      "outlets": 2
     },
     {
       "title": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis",
@@ -54,19 +70,19 @@
       "outlets": 2
     },
     {
-      "title": "More than 50 injured in explosion during village festival in Colombia",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/15/more-than-50-injured-in-explosion-at-village-festival-in-colombia",
-      "valence": -0.862,
-      "impact": 1.0,
-      "outlets": 2
+      "title": "Terrorist who plotted to behead soldier and attack royals jailed for 20 years",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/16/terrorist-plot-behead-soldier-attack-royal-family-sentence",
+      "valence": -0.935,
+      "impact": 0.94,
+      "outlets": 1
     },
     {
-      "title": "Two killed, eight injured in blast outside police station in Pakistan's Sindh",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/two-killed-eight-injured-in-blast-outside-police-station-in-pakistans-sindh/article71817784.ece",
-      "valence": -0.97,
-      "impact": 0.928,
+      "title": "Poland plans bomb shelter construction drive amid fears of Russian attack",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/europe/poland-plans-bomb-shelter-construction-drive-amid-fears-of-russian-attack",
+      "valence": -0.935,
+      "impact": 0.94,
       "outlets": 1
     },
     {
@@ -76,22 +92,6 @@
       "valence": -0.8,
       "impact": 1.0,
       "outlets": 4
-    },
-    {
-      "title": "Children are dying of hunger in Sudan as war, drought and cuts to aid inflict toll",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/children-dying-hunger-sudan-war-drought-cuts-aid-138964829",
-      "valence": -0.834,
-      "impact": 0.97,
-      "outlets": 1
-    },
-    {
-      "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
     }
   ],
   "version": "1.0",
