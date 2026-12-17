@@ -1,34 +1,18 @@
 {
-  "divergence": "1.062372",
+  "divergence": "1.061735",
   "field": "beta",
-  "updated_at": "2026-12-17T00:42:33+00:00",
-  "z": 0.567,
+  "updated_at": "2026-12-17T06:49:43+00:00",
+  "z": 0.541,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 183,
+  "new_stories": 144,
   "climate": {
-    "fast": -0.4438,
-    "slow": -0.4781,
-    "normal": -0.4778,
+    "fast": -0.4461,
+    "slow": -0.4771,
+    "normal": -0.4777,
     "spread": 0.03
   },
   "top_stories_24h": [
-    {
-      "title": "East India mine blast death toll rises to 18, as hopes fade for finding those missing",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing",
-      "valence": -0.993,
-      "impact": 1.0,
-      "outlets": 4
-    },
-    {
-      "title": "Charges filed over 2010 New Zealand mine explosion that killed 29, police say",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/manslaughter-charges-filed-2010-new-zealand-mine-explosion-138959078",
-      "valence": -0.935,
-      "impact": 1.0,
-      "outlets": 4
-    },
     {
       "title": "Sudanese mothers despair as hungry children die in a country upended by war and drought",
       "source": "ABCNews",
@@ -46,19 +30,19 @@
       "outlets": 1
     },
     {
-      "title": "2 air traffic controllers fired after jet-truck crash that killed 2 Air Canada pilots",
-      "source": "CBC",
-      "link": "https://www.cbc.ca/news/world/laguardia-controllers-fired-deadly-crash-9.7463378?cmp=rss",
-      "valence": -0.922,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
       "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
       "valence": -0.947,
       "impact": 0.97,
+      "outlets": 1
+    },
+    {
+      "title": "EU parliament seeks further Myanmar sanctions after genocide verdict",
+      "source": "JapanTimes",
+      "link": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/crime-legal/eu-myanmar-sanctions-genocide/",
+      "valence": -0.905,
+      "impact": 0.975,
       "outlets": 1
     },
     {
@@ -78,19 +62,35 @@
       "outlets": 1
     },
     {
-      "title": "US border agent charged with murder for shooting nurse during anti-ICE protest",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/us/us-border-patrol-agent-charged-with-murder-over-fatal-shooting-of-nurse-during-anti-ice-protests-in-minneapolis/articleshow/136775356.cms",
-      "valence": -0.8,
-      "impact": 1.0,
-      "outlets": 4
-    },
-    {
       "title": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
       "source": "NYTimes",
       "link": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
       "valence": -0.905,
       "impact": 0.94,
+      "outlets": 1
+    },
+    {
+      "title": "Death toll from Israel's 'accidental strike' on UN outpost in Syria rises to four, UN says",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says",
+      "valence": -0.935,
+      "impact": 0.92,
+      "outlets": 1
+    },
+    {
+      "title": "Children are dying of hunger in Sudan as war, drought and cuts to aid inflict toll",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/children-dying-hunger-sudan-war-drought-cuts-aid-138964829",
+      "valence": -0.834,
+      "impact": 0.97,
+      "outlets": 1
+    },
+    {
+      "title": "Pakistan military says 10 civilians killed in militant attack",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/pakistan-military-says-10-civilians-killed-in-militant-attack/article71824191.ece",
+      "valence": -0.935,
+      "impact": 0.91,
       "outlets": 1
     }
   ],
