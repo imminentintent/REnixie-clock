@@ -1,14 +1,14 @@
 {
-  "divergence": "1.069836",
+  "divergence": "1.064727",
   "field": "beta",
-  "updated_at": "2026-12-17T22:38:34+00:00",
-  "z": 0.874,
+  "updated_at": "2026-12-18T01:54:04+00:00",
+  "z": 0.664,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 154,
+  "new_stories": 85,
   "climate": {
-    "fast": -0.4339,
-    "slow": -0.4687,
+    "fast": -0.4448,
+    "slow": -0.4702,
     "normal": -0.4774,
     "spread": 0.03
   },
@@ -27,14 +27,6 @@
       "link": "https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five",
       "valence": -0.984,
       "impact": 0.968,
-      "outlets": 1
-    },
-    {
-      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-      "valence": -0.947,
-      "impact": 0.97,
       "outlets": 1
     },
     {
@@ -70,6 +62,14 @@
       "outlets": 1
     },
     {
+      "title": "Australian inquiry into Bondi Beach mass shooting submits final report",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report/article71828811.ece",
+      "valence": -0.947,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
       "title": "Russian attack on Zaporizhzhia leaves one dead and 23 injured",
       "source": "Euronews",
       "link": "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured",
@@ -86,17 +86,17 @@
       "outlets": 1
     },
     {
-      "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
-      "valence": -0.935,
-      "impact": 0.91,
+      "title": "ECB raises interest rates again amid Iran war energy inflation",
+      "source": "DW",
+      "link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
+      "valence": -0.862,
+      "impact": 0.94,
       "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
