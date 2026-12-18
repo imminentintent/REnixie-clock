@@ -1,23 +1,23 @@
 {
-  "divergence": "1.066079",
+  "divergence": "1.054296",
   "field": "beta",
-  "updated_at": "2026-12-18T07:39:56+00:00",
-  "z": 0.72,
+  "updated_at": "2026-12-18T14:37:58+00:00",
+  "z": 0.235,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 141,
+  "new_stories": 232,
   "climate": {
-    "fast": -0.4432,
-    "slow": -0.4684,
+    "fast": -0.4685,
+    "slow": -0.472,
     "normal": -0.4772,
     "spread": 0.03
   },
   "top_stories_24h": [
     {
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "valence": 0.976,
+      "title": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
+      "valence": -0.947,
       "impact": 1.0,
       "outlets": 2
     },
@@ -25,6 +25,14 @@
       "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
       "source": "Euronews",
       "link": "https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five",
+      "valence": -0.984,
+      "impact": 0.968,
+      "outlets": 1
+    },
+    {
+      "title": "India mine blast exposes safety lapses as death toll climbs",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
       "valence": -0.984,
       "impact": 0.968,
       "outlets": 1
@@ -46,6 +54,14 @@
       "outlets": 2
     },
     {
+      "title": "Eight people die as floods hit Tanzania's main city",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "valence": -0.885,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
       "title": "India coal mine explosion kills at least 33 as rescuers hunt for missing workers",
       "source": "Euronews",
       "link": "https://www.euronews.com/2026/12/17/india-coal-mine-explosion-kills-at-least-33-as-rescuers-hunt-for-missing-workers",
@@ -62,36 +78,20 @@
       "outlets": 1
     },
     {
-      "title": "Russian attack on Zaporizhzhia leaves one dead and 23 injured",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured",
-      "valence": -0.97,
-      "impact": 0.928,
-      "outlets": 1
-    },
-    {
-      "title": "ECB raises interest rates again amid Iran war energy inflation",
-      "source": "DW",
-      "link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
-      "valence": -0.862,
+      "title": "Hockey spectators who halted mass shooting awarded Carnegie medal",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/rhode-island-hockey-shooting-carnegie-medal",
+      "valence": -0.947,
       "impact": 0.94,
       "outlets": 1
     },
     {
-      "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
-      "valence": -0.8,
-      "impact": 0.955,
+      "title": "\"Music heals, explosions kill\": Raving in a warzone",
+      "source": "France24",
+      "link": "https://www.france24.com/en/video/20261218-music-heals-explosions-kill-raving-in-a-warzone",
+      "valence": -0.935,
+      "impact": 0.91,
       "outlets": 1
-    },
-    {
-      "title": "Three people killed in latest US military strike on boat accused of smuggling drugs in the Caribbean Sea",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 2
     }
   ],
   "version": "1.0",
