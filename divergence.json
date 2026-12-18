@@ -1,14 +1,14 @@
 {
-  "divergence": "1.038371",
+  "divergence": "1.043486",
   "field": "beta",
-  "updated_at": "2026-12-18T19:27:01+00:00",
-  "z": -0.421,
+  "updated_at": "2026-12-18T22:58:45+00:00",
+  "z": -0.21,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 195,
+  "new_stories": 107,
   "climate": {
-    "fast": -0.5007,
-    "slow": -0.4789,
+    "fast": -0.4898,
+    "slow": -0.4773,
     "normal": -0.4773,
     "spread": 0.03
   },
@@ -30,19 +30,19 @@
       "outlets": 2
     },
     {
+      "title": "Serbia raises death toll from arms factory explosions to 16 people",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+      "valence": -0.987,
+      "impact": 0.976,
+      "outlets": 1
+    },
+    {
       "title": "India mine blast exposes safety lapses as death toll climbs",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
       "valence": -0.984,
       "impact": 0.968,
-      "outlets": 1
-    },
-    {
-      "title": "Iran attacks most tankers in single day since start of war",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-      "valence": -0.947,
-      "impact": 0.97,
       "outlets": 1
     },
     {
@@ -86,17 +86,17 @@
       "outlets": 1
     },
     {
-      "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
-      "valence": -0.8,
-      "impact": 0.955,
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "valence": -0.935,
+      "impact": 0.91,
       "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 37,
+    "live": 38,
     "total": 38
   }
 }
