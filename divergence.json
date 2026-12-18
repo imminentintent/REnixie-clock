@@ -1,18 +1,26 @@
 {
-  "divergence": "1.054296",
+  "divergence": "1.038371",
   "field": "beta",
-  "updated_at": "2026-12-18T14:37:58+00:00",
-  "z": 0.235,
+  "updated_at": "2026-12-18T19:27:01+00:00",
+  "z": -0.421,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 232,
+  "new_stories": 195,
   "climate": {
-    "fast": -0.4685,
-    "slow": -0.472,
-    "normal": -0.4772,
+    "fast": -0.5007,
+    "slow": -0.4789,
+    "normal": -0.4773,
     "spread": 0.03
   },
   "top_stories_24h": [
+    {
+      "title": "Death toll from Serbia's explosives factory blasts rises to 16",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-rises-16-139038536",
+      "valence": -0.984,
+      "impact": 1.0,
+      "outlets": 2
+    },
     {
       "title": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
       "source": "Euronews",
@@ -20,14 +28,6 @@
       "valence": -0.947,
       "impact": 1.0,
       "outlets": 2
-    },
-    {
-      "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five",
-      "valence": -0.984,
-      "impact": 0.968,
-      "outlets": 1
     },
     {
       "title": "India mine blast exposes safety lapses as death toll climbs",
@@ -46,28 +46,12 @@
       "outlets": 1
     },
     {
-      "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
-      "valence": -0.885,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
       "title": "Eight people die as floods hit Tanzania's main city",
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
       "valence": -0.885,
       "impact": 1.0,
       "outlets": 2
-    },
-    {
-      "title": "India coal mine explosion kills at least 33 as rescuers hunt for missing workers",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/17/india-coal-mine-explosion-kills-at-least-33-as-rescuers-hunt-for-missing-workers",
-      "valence": -0.97,
-      "impact": 0.946,
-      "outlets": 1
     },
     {
       "title": "Australian inquiry into Bondi Beach mass shooting submits final report",
@@ -92,11 +76,27 @@
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
+    },
+    {
+      "title": "Grenade attack in Colombian capital kills 1 and wounds 4 others",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/grenade-attack-colombian-capital-kills-1-wounds-4-139039357",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+      "valence": -0.8,
+      "impact": 0.955,
+      "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
