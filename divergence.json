@@ -1,15 +1,15 @@
 {
-  "divergence": "1.025238",
+  "divergence": "1.010243",
   "field": "beta",
-  "updated_at": "2026-12-19T20:48:34+00:00",
-  "z": -0.961,
+  "updated_at": "2026-12-19T23:41:23+00:00",
+  "z": -1.578,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 63,
+  "new_stories": 51,
   "climate": {
-    "fast": -0.5267,
-    "slow": -0.4859,
-    "normal": -0.4775,
+    "fast": -0.5574,
+    "slow": -0.4924,
+    "normal": -0.4777,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -62,11 +62,27 @@
       "outlets": 1
     },
     {
+      "title": "California vet awarded $6 million after being wrongly linked to death of bomb-sniffing police dog",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-california-veterinarian-was-named-in-a-sheriffs-memo-as-having-examined-a-police-dog-that-died-in-a-hot-car-despite-never-seeing-the-animal-a-jury-has-now-awarded-her-6-million-in-a-lawsuit-against-the-county/articleshow/136870922.cms",
+      "valence": -0.922,
+      "impact": 0.92,
+      "outlets": 1
+    },
+    {
       "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
       "valence": -0.935,
       "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+      "valence": -0.935,
+      "impact": 0.892,
       "outlets": 1
     },
     {
@@ -76,22 +92,6 @@
       "valence": -0.935,
       "impact": 0.88,
       "outlets": 1
-    },
-    {
-      "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/5-killed-scores-hurt-after-bangladesh-security-forces-139060309",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "Spain’s rail operator Renfe hit by cyberattack",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/europe/spains-rail-operator-renfe-hit-by-cyberattack",
-      "valence": -0.664,
-      "impact": 1.0,
-      "outlets": 2
     }
   ],
   "version": "1.0",
