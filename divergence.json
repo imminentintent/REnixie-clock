@@ -1,14 +1,14 @@
 {
-  "divergence": "1.048144",
+  "divergence": "1.046707",
   "field": "beta",
-  "updated_at": "2026-12-19T07:28:44+00:00",
-  "z": -0.019,
+  "updated_at": "2026-12-19T13:29:29+00:00",
+  "z": -0.078,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 76,
+  "new_stories": 120,
   "climate": {
-    "fast": -0.4799,
-    "slow": -0.4758,
+    "fast": -0.4827,
+    "slow": -0.4765,
     "normal": -0.4773,
     "spread": 0.03
   },
@@ -30,43 +30,11 @@
       "outlets": 2
     },
     {
-      "title": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
-      "valence": -0.947,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
       "title": "Serbia raises death toll from arms factory explosions to 16 people",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
       "valence": -0.987,
       "impact": 0.976,
-      "outlets": 1
-    },
-    {
-      "title": "India mine blast exposes safety lapses as death toll climbs",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
-      "valence": -0.984,
-      "impact": 0.968,
-      "outlets": 1
-    },
-    {
-      "title": "Eight people die as floods hit Tanzania's main city",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-      "valence": -0.885,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "Hockey spectators who halted mass shooting awarded Carnegie medal",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/18/rhode-island-hockey-shooting-carnegie-medal",
-      "valence": -0.947,
-      "impact": 0.94,
       "outlets": 1
     },
     {
@@ -92,11 +60,43 @@
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
+    },
+    {
+      "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "Iran investigates shooting that killed four at Friday prayers",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/middle-east/iran-investigates-shooting-that-killed-four-at-friday-prayers",
+      "valence": -0.935,
+      "impact": 0.88,
+      "outlets": 1
+    },
+    {
+      "title": "US designates nihilist group Maniac Murder Cult a foreign terrorist organization",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/us-designates-maniac-murder-cult-a-terrorist-organization",
+      "valence": -0.716,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
+      "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
+      "valence": -0.862,
+      "impact": 0.88,
+      "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 36,
+    "live": 37,
     "total": 38
   }
 }
