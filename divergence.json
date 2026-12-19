@@ -1,14 +1,14 @@
 {
-  "divergence": "1.043486",
+  "divergence": "1.045756",
   "field": "beta",
-  "updated_at": "2026-12-18T22:58:45+00:00",
-  "z": -0.21,
+  "updated_at": "2026-12-19T01:56:51+00:00",
+  "z": -0.117,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 107,
+  "new_stories": 58,
   "climate": {
-    "fast": -0.4898,
-    "slow": -0.4773,
+    "fast": -0.485,
+    "slow": -0.4765,
     "normal": -0.4773,
     "spread": 0.03
   },
@@ -54,14 +54,6 @@
       "outlets": 2
     },
     {
-      "title": "Australian inquiry into Bondi Beach mass shooting submits final report",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report/article71828811.ece",
-      "valence": -0.947,
-      "impact": 0.94,
-      "outlets": 1
-    },
-    {
       "title": "Hockey spectators who halted mass shooting awarded Carnegie medal",
       "source": "Guardian",
       "link": "https://www.theguardian.com/us-news/2026/dec/18/rhode-island-hockey-shooting-carnegie-medal",
@@ -91,6 +83,14 @@
       "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
       "valence": -0.935,
       "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+      "valence": -0.8,
+      "impact": 0.955,
       "outlets": 1
     }
   ],
