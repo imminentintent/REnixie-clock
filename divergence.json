@@ -1,23 +1,23 @@
 {
-  "divergence": "1.037968",
+  "divergence": "1.035773",
   "field": "beta",
-  "updated_at": "2026-12-20T15:30:20+00:00",
-  "z": -0.437,
+  "updated_at": "2026-12-20T19:44:56+00:00",
+  "z": -0.528,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 135,
+  "new_stories": 84,
   "climate": {
-    "fast": -0.4936,
-    "slow": -0.4888,
+    "fast": -0.4981,
+    "slow": -0.4898,
     "normal": -0.4782,
     "spread": 0.03
   },
   "top_stories_24h": [
     {
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "valence": -0.947,
+      "title": "4 Pakistanis killed after attack in Iran's Sistan &amp; Balochistan province, 2 injured",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/middle-east/4-pakistanis-killed-after-attack-in-irans-sistan-balochistan-province-2-injured/articleshow/136899924.cms",
+      "valence": -0.976,
       "impact": 1.0,
       "outlets": 2
     },
@@ -38,11 +38,11 @@
       "outlets": 3
     },
     {
-      "title": "The fault behind Japan's 2011 earthquake and tsunami is locked and storing strain again",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/science/earth/the-fault-behind-japans-2011-earthquake-and-tsunami-is-locked-and-storing-strain-again-14-years-of-seafloor-data-show-after-one-station-moved-31-metres-in-the-quake-though-scientists-say-no-giant-quake-is-imminent/articleshow/136846880.cms",
-      "valence": -0.956,
-      "impact": 0.97,
+      "title": "Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges ‘massacre’",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece",
+      "valence": -0.98,
+      "impact": 0.976,
       "outlets": 1
     },
     {
@@ -51,22 +51,6 @@
       "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
       "valence": -0.947,
       "impact": 0.97,
-      "outlets": 1
-    },
-    {
-      "title": "Ukraine says it hit oil refinery in southern Russia, while three injured in drone attacks",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/europe/ukraine-says-it-hit-oil-refinery-in-southern-russia-while-three-injured-in-drone-attacks",
-      "valence": -0.862,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "Sudan war still world's largest humanitarian crisis",
-      "source": "DW",
-      "link": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf",
-      "valence": -0.935,
-      "impact": 0.96,
       "outlets": 1
     },
     {
@@ -86,11 +70,27 @@
       "outlets": 1
     },
     {
+      "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
       "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
       "valence": -0.935,
       "impact": 0.892,
+      "outlets": 1
+    },
+    {
+      "title": "2 killed in Beirut shooting after massive Hezbollah rally, fuelling sectarian fears",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/middle-east/hezbollah-stages-biggest-beirut-rally-yet-against-governments-disarmament-push",
+      "valence": -0.935,
+      "impact": 0.88,
       "outlets": 1
     }
   ],
