@@ -1,15 +1,15 @@
 {
-  "divergence": "1.010243",
+  "divergence": "1.015151",
   "field": "beta",
-  "updated_at": "2026-12-19T23:41:23+00:00",
-  "z": -1.578,
+  "updated_at": "2026-12-20T03:17:55+00:00",
+  "z": -1.376,
   "calibrating": false,
   "scorer": "lexicon",
   "new_stories": 51,
   "climate": {
-    "fast": -0.5574,
-    "slow": -0.4924,
-    "normal": -0.4777,
+    "fast": -0.5456,
+    "slow": -0.4923,
+    "normal": -0.4778,
     "spread": 0.03
   },
   "top_stories_24h": [
