@@ -1,15 +1,15 @@
 {
-  "divergence": "1.035773",
+  "divergence": "1.023083",
   "field": "beta",
-  "updated_at": "2026-12-20T19:44:56+00:00",
-  "z": -0.528,
+  "updated_at": "2026-12-20T23:00:14+00:00",
+  "z": -1.05,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 84,
+  "new_stories": 47,
   "climate": {
-    "fast": -0.4981,
-    "slow": -0.4898,
-    "normal": -0.4782,
+    "fast": -0.5246,
+    "slow": -0.4948,
+    "normal": -0.4783,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -38,11 +38,27 @@
       "outlets": 3
     },
     {
+      "title": "1 killed in Beirut shooting after massive Hezbollah rally, fuelling sectarian fears",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/middle-east/1-killed-in-beirut-shooting-after-massive-hezbollah-rally-fuelling-sectarian-fears",
+      "valence": -0.935,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
       "title": "Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges ‘massacre’",
       "source": "TheHindu",
       "link": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece",
       "valence": -0.98,
       "impact": 0.976,
+      "outlets": 1
+    },
+    {
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "valence": -0.947,
+      "impact": 0.984,
       "outlets": 1
     },
     {
@@ -62,27 +78,11 @@
       "outlets": 1
     },
     {
-      "title": "California vet awarded $6 million after being wrongly linked to death of bomb-sniffing police dog",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-california-veterinarian-was-named-in-a-sheriffs-memo-as-having-examined-a-police-dog-that-died-in-a-hot-car-despite-never-seeing-the-animal-a-jury-has-now-awarded-her-6-million-in-a-lawsuit-against-the-county/articleshow/136870922.cms",
-      "valence": -0.922,
-      "impact": 0.92,
-      "outlets": 1
-    },
-    {
       "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
       "valence": -0.935,
       "impact": 0.91,
-      "outlets": 1
-    },
-    {
-      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-      "valence": -0.935,
-      "impact": 0.892,
       "outlets": 1
     },
     {
@@ -96,7 +96,7 @@
   ],
   "version": "1.0",
   "sources": {
-    "live": 37,
+    "live": 38,
     "total": 38
   }
 }
