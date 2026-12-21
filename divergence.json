@@ -1,15 +1,15 @@
 {
-  "divergence": "1.023083",
+  "divergence": "1.020945",
   "field": "beta",
-  "updated_at": "2026-12-20T23:00:14+00:00",
-  "z": -1.05,
+  "updated_at": "2026-12-21T02:25:50+00:00",
+  "z": -1.138,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 47,
+  "new_stories": 68,
   "climate": {
-    "fast": -0.5246,
-    "slow": -0.4948,
-    "normal": -0.4783,
+    "fast": -0.5287,
+    "slow": -0.4962,
+    "normal": -0.4784,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -62,11 +62,11 @@
       "outlets": 1
     },
     {
-      "title": "Iran war live: Saudi Arabia vows ‘firm response’ after Houthi attacks",
+      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
       "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-      "valence": -0.947,
-      "impact": 0.97,
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "valence": -0.905,
+      "impact": 0.95,
       "outlets": 1
     },
     {
@@ -86,17 +86,17 @@
       "outlets": 1
     },
     {
-      "title": "2 killed in Beirut shooting after massive Hezbollah rally, fuelling sectarian fears",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/middle-east/hezbollah-stages-biggest-beirut-rally-yet-against-governments-disarmament-push",
-      "valence": -0.935,
-      "impact": 0.88,
+      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+      "valence": -0.947,
+      "impact": 0.904,
       "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
