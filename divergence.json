@@ -1,42 +1,18 @@
 {
-  "divergence": "1.008219",
+  "divergence": "1.033269",
   "field": "beta",
-  "updated_at": "2026-12-21T09:22:45+00:00",
-  "z": -1.662,
+  "updated_at": "2026-12-21T19:17:28+00:00",
+  "z": -0.631,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 148,
+  "new_stories": 296,
   "climate": {
-    "fast": -0.5533,
-    "slow": -0.5033,
-    "normal": -0.4788,
+    "fast": -0.4983,
+    "slow": -0.4971,
+    "normal": -0.4789,
     "spread": 0.03
   },
   "top_stories_24h": [
-    {
-      "title": "4 Pakistanis killed after attack in Iran's Sistan &amp; Balochistan province, 2 injured",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/middle-east/4-pakistanis-killed-after-attack-in-irans-sistan-balochistan-province-2-injured/articleshow/136899924.cms",
-      "valence": -0.976,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "Two killed in vehicle explosion near Iran's Tehran; probe on",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/two-killed-in-vehicle-explosion-near-irans-tehran-probe-on/article71838151.ece",
-      "valence": -0.935,
-      "impact": 1.0,
-      "outlets": 3
-    },
-    {
-      "title": "1 killed in Beirut shooting after massive Hezbollah rally, fuelling sectarian fears",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/middle-east/1-killed-in-beirut-shooting-after-massive-hezbollah-rally-fuelling-sectarian-fears",
-      "valence": -0.935,
-      "impact": 1.0,
-      "outlets": 2
-    },
     {
       "title": "Death toll in coastal town in western Ecuador battered by El Niño rises to 19 as more victims are located",
       "source": "Euronews",
@@ -46,12 +22,28 @@
       "outlets": 3
     },
     {
-      "title": "Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges ‘massacre’",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece",
-      "valence": -0.98,
-      "impact": 0.976,
-      "outlets": 1
+      "title": "More than 30 gold miners killed by collapse in eastern Sudan",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/middle-east/more-than-30-gold-miners-killed-by-collapse-in-eastern-sudan",
+      "valence": -0.935,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
+      "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/europe/european-investigators-visit-serbia-after-explosives-factory-blasts-kill-16-people",
+      "valence": -0.922,
+      "impact": 1.0,
+      "outlets": 4
+    },
+    {
+      "title": "Why did Iceland police shoot dead polar bear and her cub after rare sighting",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/europe/why-did-iceland-police-shoot-dead-polar-bear-and-her-cub-after-rare-sighting/articleshow/136929795.cms",
+      "valence": -0.922,
+      "impact": 1.0,
+      "outlets": 4
     },
     {
       "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
@@ -59,6 +51,22 @@
       "link": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
       "valence": -0.947,
       "impact": 0.984,
+      "outlets": 1
+    },
+    {
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "valence": -0.905,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
+      "title": "Escalating US threats against Cuba raise fears of surprise attack",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+      "valence": -0.964,
+      "impact": 0.946,
       "outlets": 1
     },
     {
@@ -78,17 +86,9 @@
       "outlets": 1
     },
     {
-      "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
-      "valence": -0.885,
-      "impact": 0.94,
-      "outlets": 1
-    },
-    {
-      "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+      "title": "Saudi Arabia says one killed, two wounded in attack on Jazan port",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/middle-east/saudi-arabia-says-one-killed-two-wounded-in-attack-on-jazan-port",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
