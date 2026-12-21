@@ -1,15 +1,15 @@
 {
-  "divergence": "1.020945",
+  "divergence": "1.008219",
   "field": "beta",
-  "updated_at": "2026-12-21T02:25:50+00:00",
-  "z": -1.138,
+  "updated_at": "2026-12-21T09:22:45+00:00",
+  "z": -1.662,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 68,
+  "new_stories": 148,
   "climate": {
-    "fast": -0.5287,
-    "slow": -0.4962,
-    "normal": -0.4784,
+    "fast": -0.5533,
+    "slow": -0.5033,
+    "normal": -0.4788,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -20,14 +20,6 @@
       "valence": -0.976,
       "impact": 1.0,
       "outlets": 2
-    },
-    {
-      "title": "Israeli forces kill 11 in Gaza, winter cold-related death toll increases",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/israeli-forces-kill-11-in-gaza-winter-cold-related-death-toll-increases/article71837458.ece",
-      "valence": -0.989,
-      "impact": 0.976,
-      "outlets": 1
     },
     {
       "title": "Two killed in vehicle explosion near Iran's Tehran; probe on",
@@ -46,6 +38,14 @@
       "outlets": 2
     },
     {
+      "title": "Death toll in coastal town in western Ecuador battered by El Niño rises to 19 as more victims are located",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/21/death-toll-in-coastal-town-in-western-ecuador-battered-by-el-nino-rises-to-19-as-more-vict",
+      "valence": -0.935,
+      "impact": 1.0,
+      "outlets": 3
+    },
+    {
       "title": "Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges ‘massacre’",
       "source": "TheHindu",
       "link": "https://www.thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece",
@@ -59,6 +59,14 @@
       "link": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
       "valence": -0.947,
       "impact": 0.984,
+      "outlets": 1
+    },
+    {
+      "title": "A 98-year-old British man who was evacuated as a child in the Second World War has become the first Guinness record holder for the oldest man to do 25 press-ups in a row, and says it was easy",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/uk/a-98-year-old-british-man-who-was-evacuated-as-a-child-in-the-second-world-war-has-become-the-first-guinness-record-holder-for-the-oldest-man-to-do-25-press-ups-in-a-row-and-says-it-was-easy/articleshow/136893951.cms",
+      "valence": -0.935,
+      "impact": 0.96,
       "outlets": 1
     },
     {
@@ -84,19 +92,11 @@
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
-    },
-    {
-      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-      "valence": -0.947,
-      "impact": 0.904,
-      "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 37,
+    "live": 38,
     "total": 38
   }
 }
