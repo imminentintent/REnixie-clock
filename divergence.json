@@ -1,14 +1,14 @@
 {
-  "divergence": "1.023323",
+  "divergence": "1.042569",
   "field": "beta",
-  "updated_at": "2026-12-22T08:22:13+00:00",
-  "z": -1.04,
+  "updated_at": "2026-12-22T16:01:14+00:00",
+  "z": -0.248,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 144,
+  "new_stories": 251,
   "climate": {
-    "fast": -0.5187,
-    "slow": -0.5019,
+    "fast": -0.4787,
+    "slow": -0.4948,
     "normal": -0.4793,
     "spread": 0.03
   },
@@ -22,6 +22,14 @@
       "outlets": 1
     },
     {
+      "title": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/europe/death-toll-in-serbia-explosives-blast-rises-to-20-russia-denies-involvement",
+      "valence": -0.984,
+      "impact": 1.0,
+      "outlets": 4
+    },
+    {
       "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
@@ -30,20 +38,12 @@
       "outlets": 1
     },
     {
-      "title": "More than 30 gold miners killed by collapse in eastern Sudan",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/middle-east/more-than-30-gold-miners-killed-by-collapse-in-eastern-sudan",
+      "title": "Gunmen kill 24, abduct at least 40 in northern Nigeria attacks",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks/article71846214.ece",
       "valence": -0.935,
       "impact": 1.0,
       "outlets": 2
-    },
-    {
-      "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/europe/european-investigators-visit-serbia-after-explosives-factory-blasts-kill-16-people",
-      "valence": -0.922,
-      "impact": 1.0,
-      "outlets": 4
     },
     {
       "title": "Why did Iceland police shoot dead polar bear and her cub after rare sighting",
@@ -62,22 +62,6 @@
       "outlets": 2
     },
     {
-      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-      "valence": -0.905,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "Escalating US threats against Cuba raise fears of surprise attack",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-      "valence": -0.964,
-      "impact": 0.946,
-      "outlets": 1
-    },
-    {
       "title": "US passes bill to ban prediction market bets on death and war",
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
@@ -86,9 +70,25 @@
       "outlets": 1
     },
     {
-      "title": "Saudi Arabia says one killed, two wounded in attack on Jazan port",
+      "title": "Iraq car attack kills Kata'ib Hezbollah commander: report",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/21/iraq-car-attack-kills-kataib-hezbollah-commander-report",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "Four people killed in drone attack on Iraq highway",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
       "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/middle-east/saudi-arabia-says-one-killed-two-wounded-in-attack-on-jazan-port",
+      "link": "https://www.straitstimes.com/world/middle-east/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
@@ -96,7 +96,7 @@
   ],
   "version": "1.0",
   "sources": {
-    "live": 37,
+    "live": 38,
     "total": 38
   }
 }
