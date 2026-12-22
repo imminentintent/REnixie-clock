@@ -1,14 +1,14 @@
 {
-  "divergence": "1.042569",
+  "divergence": "1.049160",
   "field": "beta",
-  "updated_at": "2026-12-22T16:01:14+00:00",
-  "z": -0.248,
+  "updated_at": "2026-12-22T21:37:16+00:00",
+  "z": 0.023,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 251,
+  "new_stories": 171,
   "climate": {
-    "fast": -0.4787,
-    "slow": -0.4948,
+    "fast": -0.4662,
+    "slow": -0.4911,
     "normal": -0.4793,
     "spread": 0.03
   },
@@ -46,14 +46,6 @@
       "outlets": 2
     },
     {
-      "title": "Why did Iceland police shoot dead polar bear and her cub after rare sighting",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/europe/why-did-iceland-police-shoot-dead-polar-bear-and-her-cub-after-rare-sighting/articleshow/136929795.cms",
-      "valence": -0.922,
-      "impact": 1.0,
-      "outlets": 4
-    },
-    {
       "title": "Man found guilty of hate crimes in killing 10 Black people in New York, may receive a death sentence",
       "source": "CNA",
       "link": "https://www.channelnewsasia.com/world/supermarket-killing-racist-attack-gendron-buffalo-death-penalty-6730711",
@@ -70,33 +62,41 @@
       "outlets": 1
     },
     {
-      "title": "Iraq car attack kills Kata'ib Hezbollah commander: report",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/21/iraq-car-attack-kills-kataib-hezbollah-commander-report",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
-    },
-    {
-      "title": "Four people killed in drone attack on Iraq highway",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
-    },
-    {
       "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
       "source": "StraitsTimes",
       "link": "https://www.straitstimes.com/world/middle-east/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
+    },
+    {
+      "title": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
+      "source": "ScienceMag",
+      "link": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
+      "valence": -0.922,
+      "impact": 0.91,
+      "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 36,
     "total": 38
   }
 }
