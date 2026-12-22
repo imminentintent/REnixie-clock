@@ -1,18 +1,26 @@
 {
-  "divergence": "1.029337",
+  "divergence": "1.023323",
   "field": "beta",
-  "updated_at": "2026-12-22T01:42:08+00:00",
-  "z": -0.793,
+  "updated_at": "2026-12-22T08:22:13+00:00",
+  "z": -1.04,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 171,
+  "new_stories": 144,
   "climate": {
-    "fast": -0.5065,
-    "slow": -0.499,
-    "normal": -0.4791,
+    "fast": -0.5187,
+    "slow": -0.5019,
+    "normal": -0.4793,
     "spread": 0.03
   },
   "top_stories_24h": [
+    {
+      "title": "War and Drought Escalate India’s Farmer Suicide Crisis",
+      "source": "NYTimes",
+      "link": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
+      "valence": -0.996,
+      "impact": 0.994,
+      "outlets": 1
+    },
     {
       "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
       "source": "AlJazeera",
@@ -20,14 +28,6 @@
       "valence": -0.991,
       "impact": 0.991,
       "outlets": 1
-    },
-    {
-      "title": "Death toll in coastal town in western Ecuador battered by El Niño rises to 19 as more victims are located",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/21/death-toll-in-coastal-town-in-western-ecuador-battered-by-el-nino-rises-to-19-as-more-vict",
-      "valence": -0.935,
-      "impact": 1.0,
-      "outlets": 3
     },
     {
       "title": "More than 30 gold miners killed by collapse in eastern Sudan",
@@ -78,9 +78,9 @@
       "outlets": 1
     },
     {
-      "title": "A 98-year-old British man who was evacuated as a child in the Second World War has become the first Guinness record holder for the oldest man to do 25 press-ups in a row, and says it was easy",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/uk/a-98-year-old-british-man-who-was-evacuated-as-a-child-in-the-second-world-war-has-become-the-first-guinness-record-holder-for-the-oldest-man-to-do-25-press-ups-in-a-row-and-says-it-was-easy/articleshow/136893951.cms",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "valence": -0.935,
       "impact": 0.96,
       "outlets": 1
@@ -96,7 +96,7 @@
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
