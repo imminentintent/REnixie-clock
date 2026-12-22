@@ -1,18 +1,26 @@
 {
-  "divergence": "1.033269",
+  "divergence": "1.029337",
   "field": "beta",
-  "updated_at": "2026-12-21T19:17:28+00:00",
-  "z": -0.631,
+  "updated_at": "2026-12-22T01:42:08+00:00",
+  "z": -0.793,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 296,
+  "new_stories": 171,
   "climate": {
-    "fast": -0.4983,
-    "slow": -0.4971,
-    "normal": -0.4789,
+    "fast": -0.5065,
+    "slow": -0.499,
+    "normal": -0.4791,
     "spread": 0.03
   },
   "top_stories_24h": [
+    {
+      "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+      "valence": -0.991,
+      "impact": 0.991,
+      "outlets": 1
+    },
     {
       "title": "Death toll in coastal town in western Ecuador battered by El Niño rises to 19 as more victims are located",
       "source": "Euronews",
@@ -46,12 +54,12 @@
       "outlets": 4
     },
     {
-      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-      "valence": -0.947,
-      "impact": 0.984,
-      "outlets": 1
+      "title": "Man found guilty of hate crimes in killing 10 Black people in New York, may receive a death sentence",
+      "source": "CNA",
+      "link": "https://www.channelnewsasia.com/world/supermarket-killing-racist-attack-gendron-buffalo-death-penalty-6730711",
+      "valence": -0.922,
+      "impact": 1.0,
+      "outlets": 2
     },
     {
       "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
@@ -75,14 +83,6 @@
       "link": "https://timesofindia.indiatimes.com/world/uk/a-98-year-old-british-man-who-was-evacuated-as-a-child-in-the-second-world-war-has-become-the-first-guinness-record-holder-for-the-oldest-man-to-do-25-press-ups-in-a-row-and-says-it-was-easy/articleshow/136893951.cms",
       "valence": -0.935,
       "impact": 0.96,
-      "outlets": 1
-    },
-    {
-      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-      "valence": -0.905,
-      "impact": 0.95,
       "outlets": 1
     },
     {
