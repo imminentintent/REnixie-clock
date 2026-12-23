@@ -1,26 +1,18 @@
 {
-  "divergence": "1.028801",
+  "divergence": "1.029304",
   "field": "beta",
-  "updated_at": "2026-12-23T08:14:41+00:00",
-  "z": -0.815,
+  "updated_at": "2026-12-23T15:54:44+00:00",
+  "z": -0.794,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 141,
+  "new_stories": 207,
   "climate": {
-    "fast": -0.5091,
-    "slow": -0.4985,
-    "normal": -0.4795,
+    "fast": -0.5077,
+    "slow": -0.499,
+    "normal": -0.4797,
     "spread": 0.03
   },
   "top_stories_24h": [
-    {
-      "title": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/europe/death-toll-in-serbia-explosives-blast-rises-to-20-russia-denies-involvement",
-      "valence": -0.984,
-      "impact": 1.0,
-      "outlets": 4
-    },
     {
       "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
       "source": "AlJazeera",
@@ -38,10 +30,10 @@
       "outlets": 2
     },
     {
-      "title": "Gunmen kill 24, abduct at least 40 in northern Nigeria attacks",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks/article71846214.ece",
-      "valence": -0.935,
+      "title": "South African police say nine bodies found in suspected mass shooting",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/south-african-police-say-nine-bodies-found-in-suspected-mass-shooting",
+      "valence": -0.947,
       "impact": 1.0,
       "outlets": 2
     },
@@ -62,6 +54,14 @@
       "outlets": 1
     },
     {
+      "title": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
+      "valence": -0.947,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
       "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
       "source": "Guardian",
       "link": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
@@ -70,11 +70,11 @@
       "outlets": 2
     },
     {
-      "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/middle-east/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame",
+      "title": "Death toll in Lampedusa migrant shipwreck rises to 21",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/death-toll-in-lampedusa-migrant-shipwreck-rises/article71849422.ece",
       "valence": -0.935,
-      "impact": 0.91,
+      "impact": 0.92,
       "outlets": 1
     },
     {
