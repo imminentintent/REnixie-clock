@@ -1,15 +1,15 @@
 {
-  "divergence": "1.049160",
+  "divergence": "1.041509",
   "field": "beta",
-  "updated_at": "2026-12-22T21:37:16+00:00",
-  "z": 0.023,
+  "updated_at": "2026-12-23T01:55:34+00:00",
+  "z": -0.292,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 171,
+  "new_stories": 118,
   "climate": {
-    "fast": -0.4662,
-    "slow": -0.4911,
-    "normal": -0.4793,
+    "fast": -0.4827,
+    "slow": -0.4935,
+    "normal": -0.4794,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -30,9 +30,9 @@
       "outlets": 4
     },
     {
-      "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
       "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
       "valence": -0.991,
       "impact": 0.991,
       "outlets": 1
@@ -46,9 +46,9 @@
       "outlets": 2
     },
     {
-      "title": "Man found guilty of hate crimes in killing 10 Black people in New York, may receive a death sentence",
-      "source": "CNA",
-      "link": "https://www.channelnewsasia.com/world/supermarket-killing-racist-attack-gendron-buffalo-death-penalty-6730711",
+      "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/article71846843.ece",
       "valence": -0.922,
       "impact": 1.0,
       "outlets": 2
@@ -86,17 +86,17 @@
       "outlets": 1
     },
     {
-      "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
+      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
       "source": "Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
-      "valence": -0.922,
+      "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 36,
+    "live": 37,
     "total": 38
   }
 }
