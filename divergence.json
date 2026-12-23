@@ -1,15 +1,15 @@
 {
-  "divergence": "1.029304",
+  "divergence": "1.026869",
   "field": "beta",
-  "updated_at": "2026-12-23T15:54:44+00:00",
-  "z": -0.794,
+  "updated_at": "2026-12-23T21:00:07+00:00",
+  "z": -0.894,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 207,
+  "new_stories": 191,
   "climate": {
-    "fast": -0.5077,
-    "slow": -0.499,
-    "normal": -0.4797,
+    "fast": -0.5125,
+    "slow": -0.5006,
+    "normal": -0.4798,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -46,6 +46,14 @@
       "outlets": 2
     },
     {
+      "title": "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99",
+      "source": "NYTimes",
+      "link": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
+      "valence": -0.935,
+      "impact": 0.95,
+      "outlets": 1
+    },
+    {
       "title": "Bomb kills a marine and wounds a second outside a southern Philippines church",
       "source": "ABCNews",
       "link": "https://abcnews.com/International/wireStory/bomb-kills-marine-wounds-southern-philippines-church-139140648",
@@ -78,17 +86,9 @@
       "outlets": 1
     },
     {
-      "title": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
-      "source": "ScienceMag",
-      "link": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
-    },
-    {
-      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
@@ -96,7 +96,7 @@
   ],
   "version": "1.0",
   "sources": {
-    "live": 36,
+    "live": 37,
     "total": 38
   }
 }
