@@ -1,15 +1,15 @@
 {
-  "divergence": "1.008923",
+  "divergence": "1.030166",
   "field": "beta",
-  "updated_at": "2026-12-24T07:39:26+00:00",
-  "z": -1.633,
+  "updated_at": "2026-12-24T15:20:44+00:00",
+  "z": -0.758,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 103,
+  "new_stories": 184,
   "climate": {
-    "fast": -0.5488,
-    "slow": -0.5091,
-    "normal": -0.4803,
+    "fast": -0.503,
+    "slow": -0.5031,
+    "normal": -0.4804,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -22,36 +22,28 @@
       "outlets": 2
     },
     {
-      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-      "source": "UNNews",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-      "valence": -0.998,
-      "impact": 0.995,
-      "outlets": 1
-    },
-    {
-      "title": "Pakistani airstrikes have killed 12 people, mostly women and children: Afghanistan",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/afghan-officials-new-pakistani-airstrikes-killed-12-people-139139934",
-      "valence": -0.956,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "South African police say nine bodies found in suspected mass shooting",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/south-african-police-say-nine-bodies-found-in-suspected-mass-shooting",
-      "valence": -0.947,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
       "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
       "source": "StraitsTimes",
       "link": "https://www.straitstimes.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-as-group-claims-attacks-on-kingdom",
       "valence": -0.922,
       "impact": 1.0,
       "outlets": 2
+    },
+    {
+      "title": "Indian-origin man Gurpreet Singh's death sentence upheld by Ohio Supreme Court; convicted of killing wife, 3 family members in 2019. Will he face the death penalty despite Ohio's pause on executions since 2018?",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-man-gurpreet-singhs-death-sentence-upheld-by-ohio-supreme-court-convicted-of-killing-wife-3-family-members-in-2019-will-he-face-the-death-penalty-despite-ohios-pause-on-executions-since-2018/articleshow/137017850.cms",
+      "valence": -0.98,
+      "impact": 0.952,
+      "outlets": 1
+    },
+    {
+      "title": "Two killed, several injured in car explosion in Syria’s Damascus",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+      "valence": -0.976,
+      "impact": 0.946,
+      "outlets": 1
     },
     {
       "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
@@ -70,33 +62,41 @@
       "outlets": 1
     },
     {
-      "title": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
-      "valence": -0.947,
-      "impact": 0.94,
-      "outlets": 1
-    },
-    {
-      "title": "Death toll in Lampedusa migrant shipwreck rises to 21",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/death-toll-in-lampedusa-migrant-shipwreck-rises/article71849422.ece",
-      "valence": -0.935,
-      "impact": 0.92,
-      "outlets": 1
-    },
-    {
       "title": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
       "source": "France24",
       "link": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
+    },
+    {
+      "title": "At least two killed in explosion at chemical plant in northern China according to state media",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/23/at-least-two-killed-in-explosion-at-chemical-plant-in-northern-china-according-to-state-me",
+      "valence": -0.8,
+      "impact": 0.955,
+      "outlets": 1
+    },
+    {
+      "title": "Three people killed after warehouse under construction in Texas collapses",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
+      "valence": -0.935,
+      "impact": 0.88,
+      "outlets": 1
+    },
+    {
+      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+      "valence": -0.716,
+      "impact": 1.0,
+      "outlets": 8
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
