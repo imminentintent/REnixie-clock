@@ -1,18 +1,26 @@
 {
-  "divergence": "1.021776",
+  "divergence": "1.008923",
   "field": "beta",
-  "updated_at": "2026-12-24T01:18:37+00:00",
-  "z": -1.104,
+  "updated_at": "2026-12-24T07:39:26+00:00",
+  "z": -1.633,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 90,
+  "new_stories": 103,
   "climate": {
-    "fast": -0.5226,
-    "slow": -0.5032,
-    "normal": -0.48,
+    "fast": -0.5488,
+    "slow": -0.5091,
+    "normal": -0.4803,
     "spread": 0.03
   },
   "top_stories_24h": [
+    {
+      "title": "Nepal flood death toll crosses 4,500 as hundreds missing declared dead",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/nepal-flood-death-toll-crosses-4500-as-hundreds-missing-declared-dead/article71851516.ece",
+      "valence": -0.999,
+      "impact": 1.0,
+      "outlets": 2
+    },
     {
       "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
       "source": "UNNews",
@@ -38,19 +46,27 @@
       "outlets": 2
     },
     {
+      "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-as-group-claims-attacks-on-kingdom",
+      "valence": -0.922,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
+      "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+      "valence": -0.862,
+      "impact": 1.0,
+      "outlets": 3
+    },
+    {
       "title": "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99",
       "source": "NYTimes",
       "link": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
       "valence": -0.935,
       "impact": 0.95,
-      "outlets": 1
-    },
-    {
-      "title": "Bomb kills a marine and wounds a second outside a southern Philippines church",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/bomb-kills-marine-wounds-southern-philippines-church-139140648",
-      "valence": -0.947,
-      "impact": 0.94,
       "outlets": 1
     },
     {
@@ -62,14 +78,6 @@
       "outlets": 1
     },
     {
-      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-      "valence": -0.834,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
       "title": "Death toll in Lampedusa migrant shipwreck rises to 21",
       "source": "TheHindu",
       "link": "https://www.thehindu.com/news/international/death-toll-in-lampedusa-migrant-shipwreck-rises/article71849422.ece",
@@ -78,25 +86,17 @@
       "outlets": 1
     },
     {
-      "title": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+      "title": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
       "source": "France24",
-      "link": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
+      "link": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
       "valence": -0.935,
       "impact": 0.91,
-      "outlets": 1
-    },
-    {
-      "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
-      "valence": -0.862,
-      "impact": 0.94,
       "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 37,
+    "live": 38,
     "total": 38
   }
 }
