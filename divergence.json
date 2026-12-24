@@ -1,14 +1,14 @@
 {
-  "divergence": "1.030166",
+  "divergence": "1.048517",
   "field": "beta",
-  "updated_at": "2026-12-24T15:20:44+00:00",
-  "z": -0.758,
+  "updated_at": "2026-12-24T20:46:14+00:00",
+  "z": -0.003,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 184,
+  "new_stories": 117,
   "climate": {
-    "fast": -0.503,
-    "slow": -0.5031,
+    "fast": -0.4648,
+    "slow": -0.4962,
     "normal": -0.4804,
     "spread": 0.03
   },
@@ -18,6 +18,14 @@
       "source": "TheHindu",
       "link": "https://www.thehindu.com/news/international/nepal-flood-death-toll-crosses-4500-as-hundreds-missing-declared-dead/article71851516.ece",
       "valence": -0.999,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
+      "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+      "valence": -0.976,
       "impact": 1.0,
       "outlets": 2
     },
@@ -54,27 +62,11 @@
       "outlets": 3
     },
     {
-      "title": "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99",
-      "source": "NYTimes",
-      "link": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
-      "valence": -0.935,
-      "impact": 0.95,
-      "outlets": 1
-    },
-    {
       "title": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
       "source": "France24",
       "link": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
       "valence": -0.935,
       "impact": 0.91,
-      "outlets": 1
-    },
-    {
-      "title": "At least two killed in explosion at chemical plant in northern China according to state media",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/23/at-least-two-killed-in-explosion-at-chemical-plant-in-northern-china-according-to-state-me",
-      "valence": -0.8,
-      "impact": 0.955,
       "outlets": 1
     },
     {
@@ -92,6 +84,14 @@
       "valence": -0.716,
       "impact": 1.0,
       "outlets": 8
+    },
+    {
+      "title": "Floods kill 115 in Congo's capital this week, health ministry report shows",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/floods-kill-115-in-congos-capital-this-week-health-ministry-report-shows",
+      "valence": -0.922,
+      "impact": 0.88,
+      "outlets": 1
     }
   ],
   "version": "1.0",
