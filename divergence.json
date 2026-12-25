@@ -1,39 +1,23 @@
 {
-  "divergence": "1.065427",
+  "divergence": "1.071293",
   "field": "beta",
-  "updated_at": "2026-12-25T01:00:32+00:00",
-  "z": 0.693,
+  "updated_at": "2026-12-25T07:51:52+00:00",
+  "z": 0.934,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 55,
+  "new_stories": 102,
   "climate": {
-    "fast": -0.43,
-    "slow": -0.4893,
-    "normal": -0.4803,
+    "fast": -0.4194,
+    "slow": -0.4852,
+    "normal": -0.4802,
     "spread": 0.03
   },
   "top_stories_24h": [
-    {
-      "title": "Nepal flood death toll crosses 4,500 as hundreds missing declared dead",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/nepal-flood-death-toll-crosses-4500-as-hundreds-missing-declared-dead/article71851516.ece",
-      "valence": -0.999,
-      "impact": 1.0,
-      "outlets": 2
-    },
     {
       "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
       "valence": -0.976,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-as-group-claims-attacks-on-kingdom",
-      "valence": -0.922,
       "impact": 1.0,
       "outlets": 2
     },
@@ -54,19 +38,11 @@
       "outlets": 1
     },
     {
-      "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
-      "valence": -0.862,
-      "impact": 1.0,
-      "outlets": 3
-    },
-    {
-      "title": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
-      "source": "France24",
-      "link": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
+      "title": "Three dead as Syria security source reports Damascus car bomb",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/damascus-car-bombing-incident-updates/article71855452.ece",
       "valence": -0.935,
-      "impact": 0.91,
+      "impact": 0.92,
       "outlets": 1
     },
     {
@@ -91,6 +67,30 @@
       "link": "https://www.straitstimes.com/world/floods-kill-115-in-congos-capital-this-week-health-ministry-report-shows",
       "valence": -0.922,
       "impact": 0.88,
+      "outlets": 1
+    },
+    {
+      "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
+      "valence": -0.922,
+      "impact": 0.88,
+      "outlets": 1
+    },
+    {
+      "title": "Gaza’s Christians mark fourth Christmas amid genocide",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+      "valence": -0.762,
+      "impact": 0.95,
+      "outlets": 1
+    },
+    {
+      "title": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+      "source": "France24",
+      "link": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+      "valence": -0.664,
+      "impact": 0.976,
       "outlets": 1
     }
   ],
