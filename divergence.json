@@ -1,42 +1,18 @@
 {
-  "divergence": "1.071293",
+  "divergence": "1.058200",
   "field": "beta",
-  "updated_at": "2026-12-25T07:51:52+00:00",
-  "z": 0.934,
+  "updated_at": "2026-12-25T15:25:06+00:00",
+  "z": 0.395,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 102,
+  "new_stories": 131,
   "climate": {
-    "fast": -0.4194,
-    "slow": -0.4852,
-    "normal": -0.4802,
+    "fast": -0.45,
+    "slow": -0.4866,
+    "normal": -0.4801,
     "spread": 0.03
   },
   "top_stories_24h": [
-    {
-      "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-      "valence": -0.976,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "Indian-origin man Gurpreet Singh's death sentence upheld by Ohio Supreme Court; convicted of killing wife, 3 family members in 2019. Will he face the death penalty despite Ohio's pause on executions since 2018?",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-man-gurpreet-singhs-death-sentence-upheld-by-ohio-supreme-court-convicted-of-killing-wife-3-family-members-in-2019-will-he-face-the-death-penalty-despite-ohios-pause-on-executions-since-2018/articleshow/137017850.cms",
-      "valence": -0.98,
-      "impact": 0.952,
-      "outlets": 1
-    },
-    {
-      "title": "Two killed, several injured in car explosion in Syria’s Damascus",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-      "valence": -0.976,
-      "impact": 0.946,
-      "outlets": 1
-    },
     {
       "title": "Three dead as Syria security source reports Damascus car bomb",
       "source": "TheHindu",
@@ -44,14 +20,6 @@
       "valence": -0.935,
       "impact": 0.92,
       "outlets": 1
-    },
-    {
-      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 8
     },
     {
       "title": "Five killed in Iraq militia incident, cause disputed",
@@ -86,11 +54,43 @@
       "outlets": 1
     },
     {
+      "title": "'Highly likely' object shot down was Russian cruise missile, Finland's president says",
+      "source": "SkyNews",
+      "link": "https://news.sky.com/story/highly-likely-object-shot-down-by-finlands-fighter-jets-was-russian-cruise-missile-president-says-13627377",
+      "valence": -0.664,
+      "impact": 1.0,
+      "outlets": 7
+    },
+    {
+      "title": "My Number data from 300,000 accounts possibly leaked in cyberattack",
+      "source": "JapanTimes",
+      "link": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/",
+      "valence": -0.664,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
       "title": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
       "source": "France24",
       "link": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
       "valence": -0.664,
       "impact": 0.976,
+      "outlets": 1
+    },
+    {
+      "title": "Yemen’s children take on the burden of feeding families as war rages",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+      "valence": -0.762,
+      "impact": 0.9,
+      "outlets": 1
+    },
+    {
+      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "valence": -0.762,
+      "impact": 0.9,
       "outlets": 1
     }
   ],
