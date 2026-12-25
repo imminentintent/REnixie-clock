@@ -1,18 +1,26 @@
 {
-  "divergence": "1.058200",
+  "divergence": "1.046282",
   "field": "beta",
-  "updated_at": "2026-12-25T15:25:06+00:00",
-  "z": 0.395,
+  "updated_at": "2026-12-25T20:44:26+00:00",
+  "z": -0.095,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 131,
+  "new_stories": 73,
   "climate": {
-    "fast": -0.45,
-    "slow": -0.4866,
+    "fast": -0.4765,
+    "slow": -0.4893,
     "normal": -0.4801,
     "spread": 0.03
   },
   "top_stories_24h": [
+    {
+      "title": "Death toll in Peru rises to 73 after mudslide triggered by heavy rains, dozens missing",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-dozens-missing",
+      "valence": -0.97,
+      "impact": 0.952,
+      "outlets": 1
+    },
     {
       "title": "Three dead as Syria security source reports Damascus car bomb",
       "source": "TheHindu",
@@ -22,28 +30,20 @@
       "outlets": 1
     },
     {
+      "title": "Air attack kills two at Yemen fuel port",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
       "title": "Five killed in Iraq militia incident, cause disputed",
       "source": "TheHindu",
       "link": "https://www.thehindu.com/news/international/five-killed-in-iraq-militia-incident-cause-disputed/article71854620.ece",
       "valence": -0.716,
       "impact": 1.0,
       "outlets": 2
-    },
-    {
-      "title": "Floods kill 115 in Congo's capital this week, health ministry report shows",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/floods-kill-115-in-congos-capital-this-week-health-ministry-report-shows",
-      "valence": -0.922,
-      "impact": 0.88,
-      "outlets": 1
-    },
-    {
-      "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823",
-      "valence": -0.922,
-      "impact": 0.88,
-      "outlets": 1
     },
     {
       "title": "Gaza’s Christians mark fourth Christmas amid genocide",
@@ -70,19 +70,19 @@
       "outlets": 2
     },
     {
+      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
+      "valence": -0.664,
+      "impact": 1.0,
+      "outlets": 4
+    },
+    {
       "title": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
       "source": "France24",
       "link": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
       "valence": -0.664,
       "impact": 0.976,
-      "outlets": 1
-    },
-    {
-      "title": "Yemen’s children take on the burden of feeding families as war rages",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
-      "valence": -0.762,
-      "impact": 0.9,
       "outlets": 1
     },
     {
