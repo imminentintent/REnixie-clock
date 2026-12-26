@@ -1,14 +1,14 @@
 {
-  "divergence": "1.046282",
+  "divergence": "1.041583",
   "field": "beta",
-  "updated_at": "2026-12-25T20:44:26+00:00",
-  "z": -0.095,
+  "updated_at": "2026-12-26T00:49:30+00:00",
+  "z": -0.289,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 73,
+  "new_stories": 43,
   "climate": {
-    "fast": -0.4765,
-    "slow": -0.4893,
+    "fast": -0.4869,
+    "slow": -0.4906,
     "normal": -0.4801,
     "spread": 0.03
   },
@@ -36,14 +36,6 @@
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
-    },
-    {
-      "title": "Five killed in Iraq militia incident, cause disputed",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/five-killed-in-iraq-militia-incident-cause-disputed/article71854620.ece",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 2
     },
     {
       "title": "Gaza’s Christians mark fourth Christmas amid genocide",
@@ -86,9 +78,17 @@
       "outlets": 1
     },
     {
-      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
       "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+      "valence": -0.762,
+      "impact": 0.9,
+      "outlets": 1
+    },
+    {
+      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
       "valence": -0.762,
       "impact": 0.9,
       "outlets": 1
@@ -96,7 +96,7 @@
   ],
   "version": "1.0",
   "sources": {
-    "live": 37,
+    "live": 36,
     "total": 38
   }
 }
