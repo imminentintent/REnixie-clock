@@ -1,15 +1,15 @@
 {
-  "divergence": "1.008124",
+  "divergence": "1.013666",
   "field": "beta",
-  "updated_at": "2026-12-26T13:56:34+00:00",
-  "z": -1.666,
+  "updated_at": "2026-12-26T18:38:19+00:00",
+  "z": -1.438,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 121,
+  "new_stories": 71,
   "climate": {
-    "fast": -0.5581,
-    "slow": -0.5024,
-    "normal": -0.4806,
+    "fast": -0.545,
+    "slow": -0.5026,
+    "normal": -0.4808,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -30,6 +30,14 @@
       "outlets": 6
     },
     {
+      "title": "2 women killed, 24 hurt in Riyadh by debris from missile blamed on Houthis",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/middle-east/two-women-killed-by-shrapnel-from-intercepted-houthi-missile-in-riyadh-region-saudi-authorities-say",
+      "valence": -0.935,
+      "impact": 1.0,
+      "outlets": 4
+    },
+    {
       "title": "Death toll in Peru rises to 73 after mudslide triggered by heavy rains, dozens missing",
       "source": "StraitsTimes",
       "link": "https://www.straitstimes.com/world/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-dozens-missing",
@@ -38,11 +46,11 @@
       "outlets": 1
     },
     {
-      "title": "Air attack kills two at Yemen fuel port",
+      "title": "Ukrainian war widow joins border guards after husband’s death",
       "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+      "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
       "valence": -0.935,
-      "impact": 0.91,
+      "impact": 0.96,
       "outlets": 1
     },
     {
@@ -84,19 +92,11 @@
       "valence": -0.716,
       "impact": 1.0,
       "outlets": 2
-    },
-    {
-      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
-      "valence": -0.664,
-      "impact": 1.0,
-      "outlets": 4
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 36,
+    "live": 37,
     "total": 38
   }
 }
