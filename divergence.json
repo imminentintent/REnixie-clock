@@ -1,18 +1,34 @@
 {
-  "divergence": "1.025417",
+  "divergence": "1.008124",
   "field": "beta",
-  "updated_at": "2026-12-26T06:55:51+00:00",
-  "z": -0.954,
+  "updated_at": "2026-12-26T13:56:34+00:00",
+  "z": -1.666,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 64,
+  "new_stories": 121,
   "climate": {
-    "fast": -0.5221,
-    "slow": -0.4954,
-    "normal": -0.4803,
+    "fast": -0.5581,
+    "slow": -0.5024,
+    "normal": -0.4806,
     "spread": 0.03
   },
   "top_stories_24h": [
+    {
+      "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059",
+      "valence": -0.984,
+      "impact": 1.0,
+      "outlets": 12
+    },
+    {
+      "title": "DRC’s Ebola death toll tops 7,000 as outbreak outpaces containment efforts",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/congo-says-ebola-outbreak-death-toll-tops-7000",
+      "valence": -0.984,
+      "impact": 1.0,
+      "outlets": 6
+    },
     {
       "title": "Death toll in Peru rises to 73 after mudslide triggered by heavy rains, dozens missing",
       "source": "StraitsTimes",
@@ -33,6 +49,14 @@
       "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
       "source": "StraitsTimes",
       "link": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
@@ -62,41 +86,17 @@
       "outlets": 2
     },
     {
-      "title": "'Highly likely' object shot down was Russian cruise missile, Finland's president says",
-      "source": "SkyNews",
-      "link": "https://news.sky.com/story/highly-likely-object-shot-down-by-finlands-fighter-jets-was-russian-cruise-missile-president-says-13627377",
-      "valence": -0.664,
-      "impact": 1.0,
-      "outlets": 7
-    },
-    {
-      "title": "My Number data from 300,000 accounts possibly leaked in cyberattack",
-      "source": "JapanTimes",
-      "link": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/",
-      "valence": -0.664,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
       "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
       "source": "ABCNews",
       "link": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
       "valence": -0.664,
       "impact": 1.0,
       "outlets": 4
-    },
-    {
-      "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
-      "valence": -0.885,
-      "impact": 0.84,
-      "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 37,
+    "live": 36,
     "total": 38
   }
 }
