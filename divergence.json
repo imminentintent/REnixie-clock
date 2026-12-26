@@ -1,15 +1,15 @@
 {
-  "divergence": "1.013666",
+  "divergence": "1.006378",
   "field": "beta",
-  "updated_at": "2026-12-26T18:38:19+00:00",
-  "z": -1.438,
+  "updated_at": "2026-12-26T22:35:25+00:00",
+  "z": -1.738,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 71,
+  "new_stories": 54,
   "climate": {
-    "fast": -0.545,
-    "slow": -0.5026,
-    "normal": -0.4808,
+    "fast": -0.5599,
+    "slow": -0.506,
+    "normal": -0.481,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -38,19 +38,19 @@
       "outlets": 4
     },
     {
-      "title": "Death toll in Peru rises to 73 after mudslide triggered by heavy rains, dozens missing",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-dozens-missing",
-      "valence": -0.97,
-      "impact": 0.952,
-      "outlets": 1
-    },
-    {
       "title": "Ukrainian war widow joins border guards after husband’s death",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
       "valence": -0.935,
       "impact": 0.96,
+      "outlets": 1
+    },
+    {
+      "title": "Man reports killing his family, as three children, one adult die in Florida mass stabbing",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/united-states/three-children-one-adult-killed-in-florida-mass-stabbing",
+      "valence": -0.984,
+      "impact": 0.925,
       "outlets": 1
     },
     {
@@ -70,33 +70,33 @@
       "outlets": 1
     },
     {
+      "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+      "source": "NYTimes",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "Israeli father says army’s admission it killed his hostage son reopens ‘raw wound’",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/middle-east/israeli-father-says-armys-admission-it-killed-his-hostage-son-reopens-raw-wound",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
       "title": "War and inflation define uncertain future prospects for Iranians",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
       "valence": -0.862,
       "impact": 0.94,
       "outlets": 1
-    },
-    {
-      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 3
-    },
-    {
-      "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 2
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 37,
+    "live": 36,
     "total": 38
   }
 }
