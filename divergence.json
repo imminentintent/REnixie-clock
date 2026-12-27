@@ -1,15 +1,15 @@
 {
-  "divergence": "1.006378",
+  "divergence": "1.000420",
   "field": "beta",
-  "updated_at": "2026-12-26T22:35:25+00:00",
-  "z": -1.738,
+  "updated_at": "2026-12-27T02:11:11+00:00",
+  "z": -1.983,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 54,
+  "new_stories": 46,
   "climate": {
-    "fast": -0.5599,
-    "slow": -0.506,
-    "normal": -0.481,
+    "fast": -0.5723,
+    "slow": -0.5088,
+    "normal": -0.4812,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -36,6 +36,22 @@
       "valence": -0.935,
       "impact": 1.0,
       "outlets": 4
+    },
+    {
+      "title": "Four killed, including three children, in stabbing in Florida apartment",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/florida-apartment-stabbing-many-killed/article71860228.ece",
+      "valence": -0.935,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
+      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "valence": -0.956,
+      "impact": 0.97,
+      "outlets": 1
     },
     {
       "title": "Ukrainian war widow joins border guards after husband’s death",
@@ -76,27 +92,11 @@
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
-    },
-    {
-      "title": "Israeli father says army’s admission it killed his hostage son reopens ‘raw wound’",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/middle-east/israeli-father-says-armys-admission-it-killed-his-hostage-son-reopens-raw-wound",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
-    },
-    {
-      "title": "War and inflation define uncertain future prospects for Iranians",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-      "valence": -0.862,
-      "impact": 0.94,
-      "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 36,
+    "live": 37,
     "total": 38
   }
 }
