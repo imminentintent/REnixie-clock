@@ -1,16 +1,16 @@
 {
-  "divergence": "0.704095",
+  "divergence": "0.759060",
   "field": "alpha",
-  "updated_at": "2026-12-27T16:26:44+00:00",
-  "z": -2.877,
+  "updated_at": "2026-12-27T20:52:23+00:00",
+  "z": -2.689,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 116,
+  "new_stories": 65,
   "climate": {
-    "fast": -0.6137,
-    "slow": -0.5225,
-    "normal": -0.4824,
-    "spread": 0.03
+    "fast": -0.6024,
+    "slow": -0.5243,
+    "normal": -0.4827,
+    "spread": 0.0301
   },
   "top_stories_24h": [
     {
@@ -20,14 +20,6 @@
       "valence": -0.984,
       "impact": 1.0,
       "outlets": 3
-    },
-    {
-      "title": "Four killed, including three children, in stabbing in Florida apartment",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/florida-apartment-stabbing-many-killed/article71860228.ece",
-      "valence": -0.935,
-      "impact": 1.0,
-      "outlets": 2
     },
     {
       "title": "At least four killed as Simrik Air helicopter crashes in Nepal’s Dolakha",
@@ -70,14 +62,6 @@
       "outlets": 1
     },
     {
-      "title": "Man reports killing his family, as three children, one adult die in Florida mass stabbing",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/united-states/three-children-one-adult-killed-in-florida-mass-stabbing",
-      "valence": -0.984,
-      "impact": 0.925,
-      "outlets": 1
-    },
-    {
       "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
       "source": "TheHindu",
       "link": "https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece",
@@ -86,17 +70,33 @@
       "outlets": 3
     },
     {
-      "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
-      "source": "NYTimes",
-      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+      "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
+      "valence": -0.964,
+      "impact": 0.916,
+      "outlets": 1
+    },
+    {
+      "title": "Oregon cop placed on leave after fatally shooting Utah woman travelling home for Christmas; police confirm video evidence amid outrage over no information on how Katie Timmerman was killed by a cop",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/us/oregon-cop-placed-on-leave-after-fatally-shooting-utah-woman-travelling-home-for-christmas-police-confirm-video-evidence-amid-outrage-over-no-information-on-how-katie-timmerman-was-killed-by-a-cop/articleshow/137083117.cms",
       "valence": -0.935,
-      "impact": 0.91,
+      "impact": 0.88,
+      "outlets": 1
+    },
+    {
+      "title": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
+      "source": "CNA",
+      "link": "https://www.channelnewsasia.com/world/russia-drone-strike-ukraine-kyiv-kill-6738586",
+      "valence": -0.935,
+      "impact": 0.88,
       "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 36,
+    "live": 37,
     "total": 38
   }
 }
