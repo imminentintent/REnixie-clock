@@ -1,15 +1,15 @@
 {
-  "divergence": "1.000420",
-  "field": "beta",
-  "updated_at": "2026-12-27T02:11:11+00:00",
-  "z": -1.983,
+  "divergence": "0.779173",
+  "field": "alpha",
+  "updated_at": "2026-12-27T09:09:00+00:00",
+  "z": -2.624,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 46,
+  "new_stories": 84,
   "climate": {
-    "fast": -0.5723,
-    "slow": -0.5088,
-    "normal": -0.4812,
+    "fast": -0.6044,
+    "slow": -0.5155,
+    "normal": -0.4818,
     "spread": 0.03
   },
   "top_stories_24h": [
@@ -46,10 +46,26 @@
       "outlets": 2
     },
     {
+      "title": "At least four killed as Simrik Air helicopter crashes in Nepal’s Dolakha",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/nepal-helicopter-accident-updates/article71861507.ece",
+      "valence": -0.922,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
       "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
       "valence": -0.956,
+      "impact": 0.97,
+      "outlets": 1
+    },
+    {
+      "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "valence": -0.947,
       "impact": 0.97,
       "outlets": 1
     },
@@ -70,28 +86,12 @@
       "outlets": 1
     },
     {
-      "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
-    },
-    {
-      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
-    },
-    {
-      "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
-      "source": "NYTimes",
-      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
+      "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece",
+      "valence": -0.834,
+      "impact": 1.0,
+      "outlets": 3
     }
   ],
   "version": "1.0",
