@@ -1,16 +1,16 @@
 {
-  "divergence": "0.759060",
+  "divergence": "0.807826",
   "field": "alpha",
-  "updated_at": "2026-12-27T20:52:23+00:00",
-  "z": -2.689,
+  "updated_at": "2026-12-28T00:30:09+00:00",
+  "z": -2.534,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 65,
+  "new_stories": 49,
   "climate": {
-    "fast": -0.6024,
-    "slow": -0.5243,
-    "normal": -0.4827,
-    "spread": 0.0301
+    "fast": -0.5948,
+    "slow": -0.5252,
+    "normal": -0.483,
+    "spread": 0.0305
   },
   "top_stories_24h": [
     {
@@ -30,26 +30,10 @@
       "outlets": 2
     },
     {
-      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-      "valence": -0.956,
-      "impact": 0.97,
-      "outlets": 1
-    },
-    {
       "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
       "valence": -0.956,
-      "impact": 0.97,
-      "outlets": 1
-    },
-    {
-      "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-      "valence": -0.947,
       "impact": 0.97,
       "outlets": 1
     },
@@ -92,6 +76,22 @@
       "valence": -0.935,
       "impact": 0.88,
       "outlets": 1
+    },
+    {
+      "title": "US family killed in crash while driving wrongfully accused son home from jail",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+      "valence": -0.922,
+      "impact": 0.88,
+      "outlets": 1
+    },
+    {
+      "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+      "valence": -0.664,
+      "impact": 1.0,
+      "outlets": 3
     }
   ],
   "version": "1.0",
