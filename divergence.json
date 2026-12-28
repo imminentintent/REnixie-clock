@@ -1,33 +1,25 @@
 {
-  "divergence": "0.938655",
-  "field": "alpha",
-  "updated_at": "2026-12-28T07:17:25+00:00",
-  "z": -2.158,
+  "divergence": "1.002794",
+  "field": "beta",
+  "updated_at": "2026-12-28T18:00:31+00:00",
+  "z": -1.885,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 105,
+  "new_stories": 235,
   "climate": {
-    "fast": -0.5724,
-    "slow": -0.5265,
-    "normal": -0.4834,
-    "spread": 0.0308
+    "fast": -0.5557,
+    "slow": -0.5286,
+    "normal": -0.484,
+    "spread": 0.0312
   },
   "top_stories_24h": [
     {
-      "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
       "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
-      "valence": -0.984,
+      "link": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
+      "valence": -0.991,
       "impact": 1.0,
       "outlets": 3
-    },
-    {
-      "title": "At least four killed as Simrik Air helicopter crashes in Nepal’s Dolakha",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/nepal-helicopter-accident-updates/article71861507.ece",
-      "valence": -0.922,
-      "impact": 1.0,
-      "outlets": 2
     },
     {
       "title": "Two death row inmates executed, including man convicted of 2016 care center mass stabbing",
@@ -38,10 +30,10 @@
       "outlets": 5
     },
     {
-      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-      "valence": -0.956,
+      "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
+      "valence": -0.947,
       "impact": 0.97,
       "outlets": 1
     },
@@ -54,14 +46,6 @@
       "outlets": 1
     },
     {
-      "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
-      "valence": -0.976,
-      "impact": 0.936,
-      "outlets": 1
-    },
-    {
       "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
       "source": "Guardian",
       "link": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
@@ -70,17 +54,33 @@
       "outlets": 1
     },
     {
-      "title": "Oregon cop placed on leave after fatally shooting Utah woman travelling home for Christmas; police confirm video evidence amid outrage over no information on how Katie Timmerman was killed by a cop",
-      "source": "TimesOfIndia",
-      "link": "https://timesofindia.indiatimes.com/world/us/oregon-cop-placed-on-leave-after-fatally-shooting-utah-woman-travelling-home-for-christmas-police-confirm-video-evidence-amid-outrage-over-no-information-on-how-katie-timmerman-was-killed-by-a-cop/articleshow/137083117.cms",
+      "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
+      "source": "ABCNews",
+      "link": "https://abcnews.com/International/wireStory/gunmen-kill-8-christmas-day-attack-mozambique-market-139208728",
       "valence": -0.935,
-      "impact": 0.88,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "Iranians caught between war and repression, one year on from mass protests",
+      "source": "RFI",
+      "link": "https://www.rfi.fr/en/international/20261228-iranians-caught-between-war-and-repression-one-year-after-mass-protests-grand-bazaar",
+      "valence": -0.862,
+      "impact": 0.94,
       "outlets": 1
     },
     {
       "title": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
       "source": "CNA",
       "link": "https://www.channelnewsasia.com/world/russia-drone-strike-ukraine-kyiv-kill-6738586",
+      "valence": -0.935,
+      "impact": 0.88,
+      "outlets": 1
+    },
+    {
+      "title": "Rescuers race to find survivors after German building collapse kills at least two",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/europe/rescuers-race-to-find-survivors-after-german-building-collapse-kills-at-least-two",
       "valence": -0.935,
       "impact": 0.88,
       "outlets": 1
