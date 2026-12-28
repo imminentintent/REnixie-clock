@@ -1,16 +1,16 @@
 {
-  "divergence": "0.807826",
+  "divergence": "0.938655",
   "field": "alpha",
-  "updated_at": "2026-12-28T00:30:09+00:00",
-  "z": -2.534,
+  "updated_at": "2026-12-28T07:17:25+00:00",
+  "z": -2.158,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 49,
+  "new_stories": 105,
   "climate": {
-    "fast": -0.5948,
-    "slow": -0.5252,
-    "normal": -0.483,
-    "spread": 0.0305
+    "fast": -0.5724,
+    "slow": -0.5265,
+    "normal": -0.4834,
+    "spread": 0.0308
   },
   "top_stories_24h": [
     {
@@ -30,11 +30,27 @@
       "outlets": 2
     },
     {
+      "title": "Two death row inmates executed, including man convicted of 2016 care center mass stabbing",
+      "source": "JapanTimes",
+      "link": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/sagamihara-execution-mass-murder/",
+      "valence": -0.905,
+      "impact": 1.0,
+      "outlets": 5
+    },
+    {
       "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
       "valence": -0.956,
       "impact": 0.97,
+      "outlets": 1
+    },
+    {
+      "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+      "valence": -0.935,
+      "impact": 0.96,
       "outlets": 1
     },
     {
@@ -44,14 +60,6 @@
       "valence": -0.976,
       "impact": 0.936,
       "outlets": 1
-    },
-    {
-      "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece",
-      "valence": -0.834,
-      "impact": 1.0,
-      "outlets": 3
     },
     {
       "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
@@ -84,14 +92,6 @@
       "valence": -0.922,
       "impact": 0.88,
       "outlets": 1
-    },
-    {
-      "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
-      "valence": -0.664,
-      "impact": 1.0,
-      "outlets": 3
     }
   ],
   "version": "1.0",
