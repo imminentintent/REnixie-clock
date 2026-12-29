@@ -1,25 +1,33 @@
 {
-  "divergence": "0.844806",
+  "divergence": "0.707558",
   "field": "alpha",
-  "updated_at": "2026-12-29T09:49:39+00:00",
-  "z": -2.422,
+  "updated_at": "2026-12-29T17:39:54+00:00",
+  "z": -2.865,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 142,
+  "new_stories": 236,
   "climate": {
-    "fast": -0.5848,
-    "slow": -0.5406,
-    "normal": -0.4852,
-    "spread": 0.0322
+    "fast": -0.6068,
+    "slow": -0.5517,
+    "normal": -0.4859,
+    "spread": 0.0328
   },
   "top_stories_24h": [
     {
-      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+      "title": "Bets n Bombs: War wagers fuel suspicion about Cuba strikes",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/us/bets-n-bombs-war-wagers-fuel-suspicion-about-cuba-strikes/articleshow/137143288.cms",
+      "valence": -0.956,
+      "impact": 0.98,
+      "outlets": 1
+    },
+    {
+      "title": "As U.S. bombs hit Cuba, Latin America hears Trump’s drums of war",
       "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
-      "valence": -0.991,
-      "impact": 1.0,
-      "outlets": 3
+      "link": "https://www.thehindu.com/news/international/as-us-bombs-hit-cuba-latin-america-hears-trumps-drums-of-war/article71868222.ece",
+      "valence": -0.956,
+      "impact": 0.98,
+      "outlets": 1
     },
     {
       "title": "U.S. attack on Cuba LIVE updates: Cuban leaders vow no surrender after U.S. airstrikes, thousands protest in Havana",
@@ -38,6 +46,38 @@
       "outlets": 1
     },
     {
+      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+      "source": "NYTimes",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+      "valence": -0.97,
+      "impact": 0.952,
+      "outlets": 1
+    },
+    {
+      "title": "From wildfires to floods: The growing cost of the climate crisis",
+      "source": "France24",
+      "link": "https://www.france24.com/en/video/20261229-from-wildfires-to-floods-the-growing-cost-of-the-climate-crisis",
+      "valence": -0.97,
+      "impact": 0.936,
+      "outlets": 1
+    },
+    {
+      "title": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-in-reported-saudi-strike-on-yemens-mocha",
+      "valence": -0.956,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
+      "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "valence": -0.935,
+      "impact": 0.92,
+      "outlets": 1
+    },
+    {
       "title": "At least two dead, several missing in western Germany building collapse",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
@@ -52,51 +92,11 @@
       "valence": -0.964,
       "impact": 0.904,
       "outlets": 1
-    },
-    {
-      "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/gunmen-kill-8-christmas-day-attack-mozambique-market-139208728",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
-    },
-    {
-      "title": "Donald Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/united-states/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-groups",
-      "valence": -0.762,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "Iranians caught between war and repression, one year on from mass protests",
-      "source": "RFI",
-      "link": "https://www.rfi.fr/en/international/20261228-iranians-caught-between-war-and-repression-one-year-after-mass-protests-grand-bazaar",
-      "valence": -0.862,
-      "impact": 0.94,
-      "outlets": 1
-    },
-    {
-      "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 3
-    },
-    {
-      "title": "‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-      "valence": -0.922,
-      "impact": 0.88,
-      "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 37,
+    "live": 38,
     "total": 38
   }
 }
