@@ -1,16 +1,16 @@
 {
-  "divergence": "0.809692",
+  "divergence": "0.810290",
   "field": "alpha",
-  "updated_at": "2026-12-29T22:59:16+00:00",
-  "z": -2.528,
+  "updated_at": "2026-12-30T03:21:31+00:00",
+  "z": -2.526,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 106,
+  "new_stories": 95,
   "climate": {
-    "fast": -0.5911,
-    "slow": -0.5511,
-    "normal": -0.4864,
-    "spread": 0.0337
+    "fast": -0.5925,
+    "slow": -0.5527,
+    "normal": -0.4867,
+    "spread": 0.0342
   },
   "top_stories_24h": [
     {
@@ -27,14 +27,6 @@
       "link": "https://www.thehindu.com/news/international/as-us-bombs-hit-cuba-latin-america-hears-trumps-drums-of-war/article71868222.ece",
       "valence": -0.956,
       "impact": 0.98,
-      "outlets": 1
-    },
-    {
-      "title": "U.S. attack on Cuba LIVE updates: Cuban leaders vow no surrender after U.S. airstrikes, thousands protest in Havana",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
-      "valence": -0.97,
-      "impact": 0.964,
       "outlets": 1
     },
     {
@@ -62,10 +54,10 @@
       "outlets": 1
     },
     {
-      "title": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-in-reported-saudi-strike-on-yemens-mocha",
-      "valence": -0.956,
+      "title": "U.S. attack on Cuba updates on December 29, 2026: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
+      "valence": -0.947,
       "impact": 0.94,
       "outlets": 1
     },
@@ -78,25 +70,33 @@
       "outlets": 1
     },
     {
-      "title": "At least two dead, several missing in western Germany building collapse",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
-      "valence": -0.964,
-      "impact": 0.904,
-      "outlets": 1
-    },
-    {
       "title": "A road crash in northern Nigeria leaves at least 41 people dead and 71 injured",
       "source": "ABCNews",
       "link": "https://abcnews.com/International/wireStory/road-crash-northern-nigeria-leaves-41-people-dead-139229002",
       "valence": -0.964,
       "impact": 0.904,
       "outlets": 1
+    },
+    {
+      "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
+      "source": "ScienceMag",
+      "link": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "valence": -0.935,
+      "impact": 0.91,
+      "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 38,
+    "live": 37,
     "total": 38
   }
 }
