@@ -1,40 +1,32 @@
 {
-  "divergence": "0.810290",
-  "field": "alpha",
-  "updated_at": "2026-12-30T03:21:31+00:00",
-  "z": -2.526,
+  "divergence": "1.001007",
+  "field": "beta",
+  "updated_at": "2026-12-30T11:02:40+00:00",
+  "z": -1.959,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 95,
+  "new_stories": 167,
   "climate": {
-    "fast": -0.5925,
-    "slow": -0.5527,
-    "normal": -0.4867,
-    "spread": 0.0342
+    "fast": -0.5598,
+    "slow": -0.549,
+    "normal": -0.4872,
+    "spread": 0.0345
   },
   "top_stories_24h": [
+    {
+      "title": "Germany building collapse: seven killed; police suspect deliberate explosion",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/germany-building-collapse-seven-killed-police-suspect-deliberate-explosion/article71871678.ece",
+      "valence": -0.987,
+      "impact": 1.0,
+      "outlets": 3
+    },
     {
       "title": "Bets n Bombs: War wagers fuel suspicion about Cuba strikes",
       "source": "TimesOfIndia",
       "link": "https://timesofindia.indiatimes.com/world/us/bets-n-bombs-war-wagers-fuel-suspicion-about-cuba-strikes/articleshow/137143288.cms",
       "valence": -0.956,
       "impact": 0.98,
-      "outlets": 1
-    },
-    {
-      "title": "As U.S. bombs hit Cuba, Latin America hears Trump’s drums of war",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/as-us-bombs-hit-cuba-latin-america-hears-trumps-drums-of-war/article71868222.ece",
-      "valence": -0.956,
-      "impact": 0.98,
-      "outlets": 1
-    },
-    {
-      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-      "source": "Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-      "valence": -0.956,
-      "impact": 0.97,
       "outlets": 1
     },
     {
@@ -70,14 +62,6 @@
       "outlets": 1
     },
     {
-      "title": "A road crash in northern Nigeria leaves at least 41 people dead and 71 injured",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/road-crash-northern-nigeria-leaves-41-people-dead-139229002",
-      "valence": -0.964,
-      "impact": 0.904,
-      "outlets": 1
-    },
-    {
       "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
@@ -91,6 +75,22 @@
       "link": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
       "valence": -0.935,
       "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "'Factional rivalry’: What led to California Gurudwara shooting that killed 1",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/us/factional-rivalry-what-led-to-california-gurudwara-shooting-that-killed-1/articleshow/137158048.cms",
+      "valence": -0.935,
+      "impact": 0.88,
+      "outlets": 1
+    },
+    {
+      "title": "‘Cuba poses no threat to US’: Envoy tells UN, condemns American airstrikes",
+      "source": "TimesOfIndia",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/cuba-poses-no-threat-to-us-envoy-tells-un-condemns-american-airstrikes/articleshow/137148869.cms",
+      "valence": -0.834,
+      "impact": 0.928,
       "outlets": 1
     }
   ],
