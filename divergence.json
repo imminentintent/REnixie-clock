@@ -1,18 +1,26 @@
 {
-  "divergence": "1.005995",
+  "divergence": "1.017502",
   "field": "beta",
-  "updated_at": "2026-12-31T15:12:05+00:00",
-  "z": -1.753,
+  "updated_at": "2026-12-31T21:28:32+00:00",
+  "z": -1.28,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 179,
+  "new_stories": 130,
   "climate": {
-    "fast": -0.5516,
-    "slow": -0.5505,
-    "normal": -0.4889,
-    "spread": 0.0357
+    "fast": -0.5251,
+    "slow": -0.545,
+    "normal": -0.4892,
+    "spread": 0.036
   },
   "top_stories_24h": [
+    {
+      "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+      "source": "CNA",
+      "link": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256",
+      "valence": -0.993,
+      "impact": 0.984,
+      "outlets": 1
+    },
     {
       "title": "Death toll from Serbia's factory blasts climbs to 21",
       "source": "ABCNews",
@@ -30,11 +38,11 @@
       "outlets": 1
     },
     {
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "source": "TheVerge",
-      "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "valence": -0.935,
-      "impact": 0.96,
+      "title": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece",
+      "valence": -0.947,
+      "impact": 0.94,
       "outlets": 1
     },
     {
@@ -54,30 +62,6 @@
       "outlets": 2
     },
     {
-      "title": "Ukrainian drone attack kills 15 in Russia's border Kursk region, governor says",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/europe/ukrainian-drone-attack-kills-15-in-russias-border-kursk-region-governor-says",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
-    },
-    {
-      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
-    },
-    {
-      "title": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says",
-      "source": "StraitsTimes",
-      "link": "https://www.straitstimes.com/world/europe/ukrainian-drone-attack-kills-15-in-russias-border-kursk-region-governor-says",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
-    },
-    {
       "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
       "source": "AlJazeera",
       "link": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
@@ -91,6 +75,22 @@
       "link": "https://www.thehindu.com/news/international/russian-governor-says-ukrainian-attacks-killed-five-in-border-region/article71876010.ece",
       "valence": -0.935,
       "impact": 0.91,
+      "outlets": 1
+    },
+    {
+      "title": "World bids farewell to year of war, AI fears and climate devastation",
+      "source": "JapanTimes",
+      "link": "https://www.japantimes.co.jp/news/2026/12/31/world/world-year-war-ai-climate/",
+      "valence": -0.762,
+      "impact": 1.0,
+      "outlets": 2
+    },
+    {
+      "title": "Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami'",
+      "source": "France24",
+      "link": "https://www.france24.com/en/americas/20261231-ten-events-that-defined-2026-war-in-iran-french-student-protests-and-the-us-midterms-blunami",
+      "valence": -0.862,
+      "impact": 0.94,
       "outlets": 1
     }
   ],
