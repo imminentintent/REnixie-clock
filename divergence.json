@@ -1,15 +1,15 @@
 {
-  "divergence": "1.023112",
+  "divergence": "1.025388",
   "field": "beta",
-  "updated_at": "2027-01-01T09:36:28+00:00",
-  "z": -1.049,
+  "updated_at": "2027-01-01T17:53:13+00:00",
+  "z": -0.955,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 132,
+  "new_stories": 164,
   "climate": {
-    "fast": -0.5133,
-    "slow": -0.5413,
-    "normal": -0.4897,
+    "fast": -0.5102,
+    "slow": -0.5383,
+    "normal": -0.49,
     "spread": 0.0361
   },
   "top_stories_24h": [
@@ -38,17 +38,25 @@
       "outlets": 2
     },
     {
-      "title": "Death toll from Serbia's factory blasts climbs to 21",
-      "source": "ABCNews",
-      "link": "https://abcnews.com/International/wireStory/death-toll-serbias-factory-blasts-climbs-21-139277507",
-      "valence": -0.984,
-      "impact": 0.968,
+      "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
+      "valence": -0.935,
+      "impact": 1.0,
+      "outlets": 3
+    },
+    {
+      "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+      "source": "NYTimes",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+      "valence": -0.947,
+      "impact": 0.97,
       "outlets": 1
     },
     {
-      "title": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
+      "title": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
       "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece",
+      "link": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
       "valence": -0.947,
       "impact": 0.94,
       "outlets": 1
@@ -62,17 +70,17 @@
       "outlets": 1
     },
     {
-      "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+      "title": "Two soldiers killed as Colombia ends 2026 with attacks on army",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
     },
     {
-      "title": "Two soldiers killed as Colombia ends 2026 with attacks on army",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
+      "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+      "source": "AlJazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
@@ -84,19 +92,11 @@
       "valence": -0.762,
       "impact": 1.0,
       "outlets": 2
-    },
-    {
-      "title": "Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami'",
-      "source": "France24",
-      "link": "https://www.france24.com/en/americas/20261231-ten-events-that-defined-2026-war-in-iran-french-student-protests-and-the-us-midterms-blunami",
-      "valence": -0.862,
-      "impact": 0.94,
-      "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 37,
+    "live": 36,
     "total": 38
   }
 }
