@@ -1,26 +1,18 @@
 {
-  "divergence": "1.025388",
+  "divergence": "1.010500",
   "field": "beta",
-  "updated_at": "2027-01-01T17:53:13+00:00",
-  "z": -0.955,
+  "updated_at": "2027-01-01T23:09:18+00:00",
+  "z": -1.568,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 164,
+  "new_stories": 91,
   "climate": {
-    "fast": -0.5102,
-    "slow": -0.5383,
-    "normal": -0.49,
+    "fast": -0.5486,
+    "slow": -0.5447,
+    "normal": -0.4903,
     "spread": 0.0361
   },
   "top_stories_24h": [
-    {
-      "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
-      "source": "CNA",
-      "link": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256",
-      "valence": -0.993,
-      "impact": 0.984,
-      "outlets": 1
-    },
     {
       "title": "Virginia Governor declares state of emergency in response to escalating cyber threats and attacks",
       "source": "TheHindu",
@@ -54,9 +46,41 @@
       "outlets": 1
     },
     {
+      "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
+      "source": "Guardian",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+      "valence": -0.862,
+      "impact": 1.0,
+      "outlets": 4
+    },
+    {
+      "title": "At Least 29 Killed in Colombia Airstrike Targeting Paramilitaries",
+      "source": "NYTimes",
+      "link": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
+      "valence": -0.956,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
+      "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/middle-east/yemens-houthi-run-al-masirah-tv-says-11-killed-in-saudi-airstrike-north-of-sanaa",
+      "valence": -0.956,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
       "title": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
       "source": "TheHindu",
       "link": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
+      "valence": -0.947,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
+      "title": "At least 29 members of Colombian armed group killed in bombing, president says",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/at-least-29-members-of-colombian-armed-group-killed-in-bombing-president-says",
       "valence": -0.947,
       "impact": 0.94,
       "outlets": 1
@@ -68,35 +92,11 @@
       "valence": -0.935,
       "impact": 0.92,
       "outlets": 1
-    },
-    {
-      "title": "Two soldiers killed as Colombia ends 2026 with attacks on army",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
-    },
-    {
-      "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-      "source": "AlJazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
-      "valence": -0.935,
-      "impact": 0.91,
-      "outlets": 1
-    },
-    {
-      "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party/article71878018.ece",
-      "valence": -0.762,
-      "impact": 1.0,
-      "outlets": 2
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 36,
+    "live": 37,
     "total": 38
   }
 }
