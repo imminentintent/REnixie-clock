@@ -1,15 +1,15 @@
 {
-  "divergence": "1.016738",
+  "divergence": "1.023112",
   "field": "beta",
-  "updated_at": "2027-01-01T01:59:59+00:00",
-  "z": -1.311,
+  "updated_at": "2027-01-01T09:36:28+00:00",
+  "z": -1.049,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 57,
+  "new_stories": 132,
   "climate": {
-    "fast": -0.528,
-    "slow": -0.545,
-    "normal": -0.4894,
+    "fast": -0.5133,
+    "slow": -0.5413,
+    "normal": -0.4897,
     "spread": 0.0361
   },
   "top_stories_24h": [
@@ -20,6 +20,22 @@
       "valence": -0.993,
       "impact": 0.984,
       "outlets": 1
+    },
+    {
+      "title": "Virginia Governor declares state of emergency in response to escalating cyber threats and attacks",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks/article71877863.ece",
+      "valence": -0.993,
+      "impact": 0.984,
+      "outlets": 1
+    },
+    {
+      "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
+      "source": "TheHindu",
+      "link": "https://www.thehindu.com/news/international/flash-floods-hit-indonesias-sulawesi-island-leaving-at-least-4-people-dead-and-13-missing/article71879636.ece",
+      "valence": -0.956,
+      "impact": 1.0,
+      "outlets": 2
     },
     {
       "title": "Death toll from Serbia's factory blasts climbs to 21",
@@ -38,11 +54,11 @@
       "outlets": 1
     },
     {
-      "title": "23 killed, 25 injured in bus crash in eastern Turkiye",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/bus-crash-in-eastern-turkiye-several-killed-scored-injured/article71875591.ece",
-      "valence": -0.97,
-      "impact": 0.928,
+      "title": "Fewer migrants arrived in Europe by sea in 2026 but death toll rose, warns UN",
+      "source": "RFI",
+      "link": "https://www.rfi.fr/en/international/20270101-fewer-migrants-arrived-in-europe-by-sea-in-2026-but-death-toll-rose-warns-un",
+      "valence": -0.935,
+      "impact": 0.92,
       "outlets": 1
     },
     {
@@ -54,20 +70,12 @@
       "outlets": 1
     },
     {
-      "title": "Russian governor says Ukrainian attacks killed five in border region",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/russian-governor-says-ukrainian-attacks-killed-five-in-border-region/article71876010.ece",
+      "title": "Two soldiers killed as Colombia ends 2026 with attacks on army",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
       "valence": -0.935,
       "impact": 0.91,
       "outlets": 1
-    },
-    {
-      "title": "World bids farewell to year of war, AI fears and climate devastation",
-      "source": "JapanTimes",
-      "link": "https://www.japantimes.co.jp/news/2026/12/31/world/world-year-war-ai-climate/",
-      "valence": -0.762,
-      "impact": 1.0,
-      "outlets": 2
     },
     {
       "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
@@ -84,14 +92,6 @@
       "valence": -0.862,
       "impact": 0.94,
       "outlets": 1
-    },
-    {
-      "title": "Magnitude 6.0 earthquake strikes off Indonesia's Java island",
-      "source": "CNA",
-      "link": "https://www.channelnewsasia.com/asia/magnitude-6-earthquake-indonesia-java-island-6744206",
-      "valence": -0.716,
-      "impact": 1.0,
-      "outlets": 2
     }
   ],
   "version": "1.0",
