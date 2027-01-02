@@ -1,34 +1,18 @@
 {
-  "divergence": "0.872722",
+  "divergence": "0.884714",
   "field": "alpha",
-  "updated_at": "2027-01-02T03:35:42+00:00",
-  "z": -2.34,
+  "updated_at": "2027-01-02T11:01:48+00:00",
+  "z": -2.306,
   "calibrating": false,
   "scorer": "lexicon",
-  "new_stories": 75,
+  "new_stories": 140,
   "climate": {
-    "fast": -0.5948,
-    "slow": -0.5555,
-    "normal": -0.4906,
-    "spread": 0.0363
+    "fast": -0.5919,
+    "slow": -0.5582,
+    "normal": -0.4912,
+    "spread": 0.0366
   },
   "top_stories_24h": [
-    {
-      "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
-      "source": "TheHindu",
-      "link": "https://www.thehindu.com/news/international/flash-floods-hit-indonesias-sulawesi-island-leaving-at-least-4-people-dead-and-13-missing/article71879636.ece",
-      "valence": -0.956,
-      "impact": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
-      "valence": -0.935,
-      "impact": 1.0,
-      "outlets": 3
-    },
     {
       "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's guards targeting 'U.S., Israeli targets'",
       "source": "TheHindu",
@@ -38,11 +22,11 @@
       "outlets": 4
     },
     {
-      "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
-      "source": "NYTimes",
-      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
-      "valence": -0.947,
-      "impact": 0.97,
+      "title": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one",
+      "source": "France24",
+      "link": "https://www.france24.com/en/uae-condemns-unprovoked-iranian-agression-after-missile-debris-kills-one",
+      "valence": -0.97,
+      "impact": 0.946,
       "outlets": 1
     },
     {
@@ -92,11 +76,27 @@
       "valence": -0.947,
       "impact": 0.94,
       "outlets": 1
+    },
+    {
+      "title": "At least 29 members of Colombian armed group killed in bombing, president says",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/at-least-29-members-of-colombian-armed-group-killed-in-bombing-president-says",
+      "valence": -0.947,
+      "impact": 0.94,
+      "outlets": 1
+    },
+    {
+      "title": "At least 31 members of Colombian armed group killed in bombing, president says",
+      "source": "StraitsTimes",
+      "link": "https://www.straitstimes.com/world/at-least-29-members-of-colombian-armed-group-killed-in-bombing-president-says",
+      "valence": -0.947,
+      "impact": 0.94,
+      "outlets": 1
     }
   ],
   "version": "1.0",
   "sources": {
-    "live": 36,
+    "live": 37,
     "total": 38
   }
 }
